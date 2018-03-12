@@ -40,7 +40,7 @@ http://www.azarask.in/blog/post/privacy-icons/, https://wiki.mozilla.org/Privacy
 > Aza Raskin's Privacy Icons
 
 https://twitter.com/CraftyDeano/status/956235634154332168
-> Apple privacy icon
+> Apple iOS privacy icon
 
 http://oro.open.ac.uk/47431/1/proceedings.pdf
 > Privacy-by-Design Framework for Assessing Internet of Things Applications and Platforms
