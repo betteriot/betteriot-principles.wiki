@@ -1,6 +1,6 @@
 [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/), [iotmark.org](http://iotmark.org/)
 
-A semi-structured collection of background material about https://github.com/openiotmark/iotmark-principles
+A semi-structured collection of background material.
 ## Versions
 https://github.com/openiotmark/iotmark-principles (most recent)
 
