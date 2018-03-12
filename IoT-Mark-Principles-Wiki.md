@@ -65,6 +65,9 @@ https://privacyscore.org/, https://privacyscore.org/site/17907/, https://arxiv.o
 
 https://www.eff.org/privacybadger
 > blocks spying ads and invisible trackers.
+
+https://www.acm.org/articles/bulletins/2018/march/usacm-statement-on-data-privacy, https://www.acm.org/binaries/content/assets/public-policy/2018_usacm_statement_preservingpersonalprivacy.pdf
+> 10 principles and practices for building data privacy into modern technological systems. [] Fairness; Transparency; Collection Limitation and Minimisation; Individual Control; Data Integrity and Quality; Data Security; Data Retention and Disposal; Privacy Enhancement; Management and Accountability; Risk	Management
 ## Interoperability
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
