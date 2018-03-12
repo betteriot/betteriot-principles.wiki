@@ -7,6 +7,9 @@ https://docs.google.com/spreadsheets/d/1u-4g1XjtdYNaLhil1fSPzsw1v6OuTiTM3Mu0jaFE
 
 http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
 > Securing consumer trust in the IoT, Principles and Recommendations 2017 - Connectivity and inclusion; Information and transparency; Ownership and use; Security and safety; Liability; Data protection and privacy online; Complaints handling and redress; Competition and choice; Lifecycle
+
+https://www.thewavingcat.com/iot-trustmark/
+> A Trustmark for IoT - Good data practices; Good security practices; Openness; Lifecycle management; Establishing that the producing organization is trustworthy
 ## Definitions
 http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 > A simple reference model for connected products - Connected product; Device; Gateway; Backend; Client
