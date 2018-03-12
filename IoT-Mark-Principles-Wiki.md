@@ -62,6 +62,8 @@ https://eero.com/legal/open
 https://www.tesla.com/blog/all-our-patent-are-belong-you
 > applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
 ## Data Governance
+https://theodi.org/about-the-odi/the-data-spectrum/
+> The Data Spectrum helps you understand the language of data
 ## Permissions & Ownership
 ## Transparency
 ## Security
