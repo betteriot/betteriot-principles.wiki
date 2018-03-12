@@ -53,6 +53,9 @@ https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs
 https://www.amazon.com/gp/help/customer/display.html?nodeId=201626480 (Alexa Device), https://www.amazon.com/gp/help/customer/display.html?nodeId=200203720 (Kindle)
 > Amazon - Source Code Notice; In accordance with certain free and open source software licenses, Amazon is pleased to make available to you for download an archive file of machine readable source code
 
+https://github.com/alexa/avs-device-sdk
+> An [Apache 2.0 licensed] SDK for commercial device makers to integrate Alexa directly into connected products.
+
 https://eero.com/legal/open
 > Eero - Open source compliance
 
