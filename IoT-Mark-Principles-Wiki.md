@@ -10,7 +10,7 @@ http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 >  the term _privacy_ means very different things to people […] Solitude; Intimacy; Anonymity; Reserve
 
-> [T]he right to informational self-determination is not only granted for the sake of the individual, but also in the interest of the public, to guarantee a free and democratic communication order.16
+> The right to informational self-determination is not only granted for the sake of the individual, but also in the interest of the public, to guarantee a free and democratic communication order
 
 >  potentially harmful activities: Information collection; Information processing; Information dissemination; Distortion; Invasion
 ## Interoperability
