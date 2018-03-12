@@ -23,7 +23,7 @@ https://www.tesla.com/blog/all-our-patent-are-belong-you
 > applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
 
 https://blog.safecast.org/faq/licenses/
-> Safecast data is published under a CC0 designation [...] The hardware developed by Safecast is open source [...]Software is licensed under the MIT license unless otherwise specified
+> Safecast data is published under a CC0 designation […] The hardware developed by Safecast is open source [	…]Software is licensed under the MIT license unless otherwise specified
 ## Data Governance
 ## Permissions & Ownership
 ## Transparency
