@@ -8,7 +8,7 @@ https://github.com/openiotmark/iotmark-principles/tree/v20180309
 
 https://github.com/openiotmark/iotmark-principles/tree/v20171018
 
-(https://github.com/openiotmark/iotmark-principles/tree/mozfest-2017)
+https://github.com/openiotmark/iotmark-principles/tree/mozfest-2017
 
 ## Similar initiatives
 http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
