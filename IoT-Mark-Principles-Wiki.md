@@ -22,7 +22,7 @@ https://medium.com/@iotwatch/what-does-it-take-to-make-better-connected-products
 https://www.tesla.com/blog/all-our-patent-are-belong-you
 > applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
 
-https://blog.safecast.org/faq/licenses/
+https://blog.safecast.org/faq/licenses/, https://github.com/safecast
 > Safecast data is published under a CC0 designation […] **hardware developed by Safecast is open source** […] Software is licensed under the MIT license unless otherwise specified
 
 https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs
