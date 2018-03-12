@@ -36,6 +36,9 @@ http://www.eugdpr.org/key-changes.html
 https://www.slideshare.net/sasvangent/gdpr-for-things-thingscon-amsterdam-2017
 > GDPR for Things - ThingsCon Amsterdam 2017
 
+https://twitter.com/ameellio/status/964448613584850945, https://hbr.org/2018/02/research-a-strong-privacy-policy-can-save-your-company-millions
+> chart of Fortune 100 privacy policies
+
 http://www.azarask.in/blog/post/privacy-icons/, https://wiki.mozilla.org/Privacy_Icons
 > Aza Raskin's Privacy Icons
 
