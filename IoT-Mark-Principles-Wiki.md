@@ -1,6 +1,6 @@
 CC BY-SA, iotmark.org
 
-A semi-structured collection of background material.
+A semi-structured collection of background material about https://github.com/openiotmark/iotmark-principles
 ## Similar initiatives
 https://docs.google.com/spreadsheets/d/1u-4g1XjtdYNaLhil1fSPzsw1v6OuTiTM3Mu0jaFEl1Q/edit?usp=sharing
 > Landscape of 30+ similar initiatives
