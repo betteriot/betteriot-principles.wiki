@@ -21,6 +21,9 @@ http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 
 >  potentially harmful activities: Information collection; Information processing; Information dissemination; Distortion; Invasion
 
+https://twitter.com/zeynep/status/958325186310307840
+>  The Strava debacle shows that individualized "informed consent" is not sufficient for data privacy. Given the complexity, companies cannot fully inform us, and thus we cannot fully consent. Data privacy is more a public good.
+
 http://jenpersson.com/the-internet-of-things/
 > Privacy is a human right. There can be no ethical model of discrimination based on any non-consensual invasion of privacy. Privacy is not something I should pay to have. You should not design products that reduce my rights. GDPR requires privacy-by-design and data protection by default. Now is that chance for IoT manufacturers to lead that shift towards higher standards.
 
@@ -36,6 +39,14 @@ https://www.slideshare.net/sasvangent/gdpr-for-things-thingscon-amsterdam-2017
 http://www.azarask.in/blog/post/privacy-icons/, https://wiki.mozilla.org/Privacy_Icons
 > Aza Raskin's Privacy Icons
 
+https://twitter.com/CraftyDeano/status/956235634154332168
+> Apple privacy icon
+
+http://oro.open.ac.uk/47431/1/proceedings.pdf
+> Privacy-by-Design Framework for Assessing Internet of Things Applications and Platforms
+
+http://ec.europa.eu/justice/smedataprotect/index_en.htm
+> Find out what [GDPR] means for your SME.
 ## Interoperability
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
