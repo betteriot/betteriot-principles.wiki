@@ -32,6 +32,9 @@ https://opensource.org/osd
 http://choosealicense.org/
 > I want it simple and permissive: [MIT License](https://choosealicense.com/licenses/mit/) […] I'm concerned about patents: [Apache License 2.0](https://choosealicense.com/licenses/apache-2.0/) […] I care about sharing improvements: [GNU GPLv3](https://choosealicense.com/licenses/gpl-3.0/) […] More licenses are available.
 
+https://www.oshwa.org/definition/
+> **Open source hardware** is hardware whose design is made publicly available so that anyone can study, modify, distribute, make, and sell the design or hardware based on that design.
+
 http://certificate.oshwa.org/
 > **The Open Source Hardware Association Certification** was created in response to overwhelming demand for a clearer and more transparent method of identifying and marketing open source hardware products. The purpose of this certification is to provide an easy and straightforward way for producers to indicate that their products meet a uniform and well-defined standard for open-source compliance, benefiting both creators and consumers of these products.
 
