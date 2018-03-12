@@ -8,7 +8,9 @@ http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 > A simple reference model for connected products - Connected product; Device; Gateway; Backend; Client
 ## Privacy
 http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
->  the term _privacy_ means very different things to people []
+>  the term _privacy_ means very different things to people […] Solitude; Intimacy; Anonymity; Reserve
+
+>  potentially harmful activities: Information collection; Information processing; Information dissemination; Distortion; Invasion
 ## Interoperability
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
