@@ -59,6 +59,12 @@ http://ec.europa.eu/justice/smedataprotect/index_en.htm
 
 https://blog.chrisadams.me.uk/2018/02/21/omgdpr/
 > OMGDPR a GPDR-themed event in Berlin
+
+https://privacyscore.org/, https://privacyscore.org/site/17907/, https://arxiv.org/abs/1705.05139
+> PrivacyScore can only report on technical security and privacy measures that can be analyzed automatically. In particular, we do not analyze privacy policies, whether informed consent was obtained, etc. This may change in the future.
+
+https://www.eff.org/privacybadger
+> blocks spying ads and invisible trackers.
 ## Interoperability
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
