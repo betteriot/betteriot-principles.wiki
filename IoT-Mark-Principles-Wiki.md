@@ -19,14 +19,14 @@ http://opendefinition.org/od/2.1/en/
 https://medium.com/@iotwatch/what-does-it-take-to-make-better-connected-products-1275565268ff
 > **Encouraging open sourceness but not imposing it**. This will polarise many in the open source hardware community but the strength of the mark will be in being able to be adopted in a commercial environment where people do have to make money, either through their IP over the hardware or the software. We have to be able to inspire people to do things in a better way, but not force them to.
 
-https://www.tesla.com/blog/all-our-patent-are-belong-you
-> applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
-
 https://blog.safecast.org/faq/licenses/, https://github.com/safecast
 > Safecast data is published under a CC0 designation […] **hardware developed by Safecast is open source** […] Software is licensed under the MIT license unless otherwise specified
 
 https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs
 > Usage […] Some of the the Logitech Harmony remotes includes a smart hub that contains a number of open source software packages.
+
+https://www.tesla.com/blog/all-our-patent-are-belong-you
+> applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
 ## Data Governance
 ## Permissions & Ownership
 ## Transparency
