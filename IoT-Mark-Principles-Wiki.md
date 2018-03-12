@@ -50,6 +50,12 @@ https://blog.safecast.org/faq/licenses/, https://github.com/safecast
 https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs
 > Usage […] Some of the the Logitech Harmony remotes includes a smart hub that contains a number of open source software packages.
 
+https://www.amazon.com/gp/help/customer/display.html?nodeId=201626480 (Alexa Device), https://www.amazon.com/gp/help/customer/display.html?nodeId=200203720 (Kindle)
+> Amazon - Source Code Notice; In accordance with certain free and open source software licenses, Amazon is pleased to make available to you for download an archive file of machine readable source code
+
+https://eero.com/legal/open
+> Eero - Open source compliance
+
 https://www.tesla.com/blog/all-our-patent-are-belong-you
 > applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
 ## Data Governance
