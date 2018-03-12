@@ -1,6 +1,15 @@
 [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/), [iotmark.org](http://iotmark.org/)
 
 A semi-structured collection of background material about https://github.com/openiotmark/iotmark-principles
+## Versions
+https://github.com/openiotmark/iotmark-principles (most recent)
+
+https://github.com/openiotmark/iotmark-principles/tree/v20180309
+
+https://github.com/openiotmark/iotmark-principles/tree/v20171018
+
+(https://github.com/openiotmark/iotmark-principles/tree/mozfest-2017)
+
 ## Similar initiatives
 http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
 > Securing consumer trust in the IoT, Principles and Recommendations 2017 - Connectivity and inclusion; Information and transparency; Ownership and use; Security and safety; Liability; Data protection and privacy online; Complaints handling and redress; Competition and choice; Lifecycle
