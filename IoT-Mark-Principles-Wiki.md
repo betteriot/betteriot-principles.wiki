@@ -18,6 +18,8 @@ http://opendefinition.org/od/2.1/en/
 > Summary: Knowledge is open if anyone is free to access, use, modify, and share it — subject, at most, to measures that preserve provenance and openness.
 
 https://opensource.org/osd
+> The Open Source Definition
+
 > Open source doesn't just mean access to the source code. The distribution terms of open-source software must comply with the following criteria: Free Redistribution; Source Code; Derived Works; Integrity of The Author's Source Code; No Discrimination Against Persons or Groups; No Discrimination Against Fields of Endeavor; Distribution of License; License Must Not Be Specific to a Product; License Must Not Restrict Other Software; License Must Be Technology-Neutral
 
 http://choosealicense.org/
