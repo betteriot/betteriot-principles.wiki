@@ -11,6 +11,14 @@ http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in working with manufacturers to bring innovative medical devices to patients who need them, interoperability is an indispensable concept.
 ## Openness
+http://opendefinition.org/od/2.1/en/
+
+https://medium.com/@iotwatch/what-does-it-take-to-make-better-connected-products-1275565268ff
+> These are some of the highlights for me:
+> *Encouraging open sourceness but not imposing it*. This will polarise many in the open source hardware community but the strength of the mark will be in being able to be adopted in a commercial environment where people do have to make money, either through their IP over the hardware or the software. We have to be able to inspire people to do things in a better way, but not force them to.
+
+https://www.tesla.com/blog/all-our-patent-are-belong-you
+> applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
 ## Data Governance
 ## Permissions & Ownership
 ## Transparency
