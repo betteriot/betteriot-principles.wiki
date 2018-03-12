@@ -22,9 +22,8 @@ https://medium.com/@iotwatch/what-does-it-take-to-make-better-connected-products
 https://www.tesla.com/blog/all-our-patent-are-belong-you
 > applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
 
-### Examples
-[Nest](https://nest.com/) is based on opensource https://nest.com/legal/compliance/
-[Safecast](https://safecast.org/) is open hardware & open source software & open data https://github.com/Safecast/
+https://blog.safecast.org/faq/licenses/
+> Safecast data is published under a CC0 designation [...] The hardware developed by Safecast is open source [...]Software is licensed under the MIT license unless otherwise specified
 ## Data Governance
 ## Permissions & Ownership
 ## Transparency
@@ -45,3 +44,11 @@ http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+REPORT+A8-2017-
 
 http://widgets.weforum.org/iot4d/
 > The framework is [a] way of looking at IoT projects and their impact; it does not claim to be the most comprehensive or the most illustrative and it focuses only on the most prominent SDG being addressed by a given project.
+### Examples
+## Nest
+- https://nest.com/
+- based on open source software https://nest.com/legal/compliance/
+## Safecast
+- https://safecast.org/
+- https://blog.safecast.org/faq/licenses/
+- https://github.com/Safecast/
