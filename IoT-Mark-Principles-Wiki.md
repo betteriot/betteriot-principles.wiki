@@ -24,3 +24,5 @@ A semi-structured collection of background material.
 ## Lifecycle
 - https://motherboard.vice.com/en_us/article/8xdp94/right-to-repair-california-bill?utm_source=mbtwitter
 > A California lawmaker is making the state the 18th in the country to consider legislation that would make it easier to fix your things.
+- http://widgets.weforum.org/iot4d/
+> The framework is [a] way of looking at IoT projects and their impact; it does not claim to be the most comprehensive or the most illustrative and it focuses only on the most prominent SDG being addressed by a given project. 
