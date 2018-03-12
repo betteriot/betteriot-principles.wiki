@@ -69,13 +69,13 @@ https://theodi.org/about-the-odi/the-data-spectrum/
 > The Data Spectrum helps you understand the language of data: Closed; Shared; Open
 ![](https://theodi.org/wp-content/uploads/2018/02/Screen-Shot-2018-02-27-at-12.42.42.png)
 (CC BY, theodi.org)
-
+## Permissions & Ownership
 https://www.midata.coop/
 > Midata.coop enables citizens to securely store, manage and control access to their personal data by helping them to establish and own national/regional not-for-profit MIDATA cooperatives.
 
 https://www.gov.uk/government/news/the-midata-vision-of-consumer-empowerment
 > Government-backed initiative to empower individuals [with] control over the use of their own data.
-## Permissions & Ownership
+
 https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
 > Das Recht am eigenen Bild […] besagt, dass jeder Mensch grundsätzlich selbst darüber bestimmen darf, ob und in welchem Zusammenhang Bilder von ihm veröffentlicht werden.
 ## Transparency
