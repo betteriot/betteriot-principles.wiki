@@ -18,7 +18,7 @@ http://opendefinition.org/od/2.1/en/
 > Summary: Knowledge is open if anyone is free to access, use, modify, and share it — subject, at most, to measures that preserve provenance and openness.
 
 https://opensource.org/osd
-> Open source doesn't just mean access to the source code. The distribution terms of open-source software must comply with the following criteria: Free Redistribution * Source Code * Derived Works * Integrity of The Author's Source Code * No Discrimination Against Persons or Groups * No Discrimination Against Fields of Endeavor * Distribution of License * License Must Not Be Specific to a Product * License Must Not Restrict Other Software * License Must Be Technology-Neutral
+> Open source doesn't just mean access to the source code. The distribution terms of open-source software must comply with the following criteria: Free Redistribution; Source Code; Derived Works; Integrity of The Author's Source Code; No Discrimination Against Persons or Groups; No Discrimination Against Fields of Endeavor; Distribution of License; License Must Not Be Specific to a Product; License Must Not Restrict Other Software; License Must Be Technology-Neutral
 
 http://choosealicense.org/
 > 
@@ -45,12 +45,7 @@ https://motherboard.vice.com/en_us/article/8xdp94/right-to-repair-california-bil
 http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+REPORT+A8-2017-0214+0+DOC+XML+V0//EN
 > [EU motion] on a longer lifetime for products: benefits for consumers and companies
 (2016/2272(INI))
-> * Designing robust, durable and high-quality products
-> * Promoting repairability and longevity
-> * Operating a usage-oriented economic model and supporting SMEs and employment in the EU
-> * Ensuring better information for consumers
-> * Measures on planned obsolescence
-> * Protecting consumers against software obsolescence
+> Designing robust, durable and high-quality products; Promoting repairability and longevity; Operating a usage-oriented economic model and supporting SMEs and employment in the EU; Ensuring better information for consumers; Measures on planned obsolescence; Protecting consumers against software obsolescence
 
 http://widgets.weforum.org/iot4d/
 > The framework is [a] way of looking at IoT projects and their impact; it does not claim to be the most comprehensive or the most illustrative and it focuses only on the most prominent SDG being addressed by a given project.
