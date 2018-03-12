@@ -54,11 +54,3 @@ http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+REPORT+A8-2017-
 
 http://widgets.weforum.org/iot4d/
 > The framework is [a] way of looking at IoT projects and their impact; it does not claim to be the most comprehensive or the most illustrative and it focuses only on the most prominent SDG being addressed by a given project.
-### Examples
-## Nest
-- https://nest.com/
-- based on open source software https://nest.com/legal/compliance/
-## Safecast
-- https://safecast.org/
-- https://blog.safecast.org/faq/licenses/
-- https://github.com/Safecast/
