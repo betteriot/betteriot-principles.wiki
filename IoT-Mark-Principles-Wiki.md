@@ -22,4 +22,5 @@ A semi-structured collection of background material.
 ## Security
 - 
 ## Lifecycle
-- 
+- https://motherboard.vice.com/en_us/article/8xdp94/right-to-repair-california-bill?utm_source=mbtwitter
+> A California lawmaker is making the state the 18th in the country to consider legislation that would make it easier to fix your things.
