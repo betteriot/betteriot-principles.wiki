@@ -21,6 +21,10 @@ https://medium.com/@iotwatch/what-does-it-take-to-make-better-connected-products
 
 https://www.tesla.com/blog/all-our-patent-are-belong-you
 > applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
+
+Examples
+- Nest is based on opensource https://nest.com/legal/compliance/
+- Safecast is open hardware & open source software & open data https://safecast.org/, https://github.com/Safecast/
 ## Data Governance
 ## Permissions & Ownership
 ## Transparency
