@@ -70,6 +70,8 @@ https://theodi.org/about-the-odi/the-data-spectrum/
 ![](https://theodi.org/wp-content/uploads/2018/02/Screen-Shot-2018-02-27-at-12.42.42.png)
 (CC BY, theodi.org)
 ## Permissions & Ownership
+https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
+> Das Recht am eigenen Bild […] besagt, dass jeder Mensch grundsätzlich selbst darüber bestimmen darf, ob und in welchem Zusammenhang Bilder von ihm veröffentlicht werden.
 ## Transparency
 ## Security
 ## Lifecycle
