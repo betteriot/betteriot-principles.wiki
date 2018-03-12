@@ -26,7 +26,7 @@ https://blog.safecast.org/faq/licenses/
 > Safecast data is published under a CC0 designation […] The hardware developed by Safecast is open source [	…] Software is licensed under the MIT license unless otherwise specified
 
 https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs
-> Some of the the Logitech Harmony remotes includes a smart hub that contains a number of open source software packages.
+> Usage […] Some of the the Logitech Harmony remotes includes a smart hub that contains a number of open source software packages.
 ## Data Governance
 ## Permissions & Ownership
 ## Transparency
