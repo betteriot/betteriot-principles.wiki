@@ -10,6 +10,8 @@ http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 >  the term _privacy_ means very different things to people […] Solitude; Intimacy; Anonymity; Reserve
 
+> [T]he right to informational self-determination is not only granted for the sake of the individual, but also in the interest of the public, to guarantee a free and democratic communication order.16
+
 >  potentially harmful activities: Information collection; Information processing; Information dissemination; Distortion; Invasion
 ## Interoperability
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
