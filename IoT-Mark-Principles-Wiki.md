@@ -33,6 +33,9 @@ https://ico.org.uk/for-organisations/guide-to-the-general-data-protection-regula
 http://www.eugdpr.org/key-changes.html
 > Data Subject Rights: Breach Notification; Right to Access; Right to be Forgotten; Data Portability; Privacy by Design; Data Protection Officers
 
+https://www.politico.eu/article/europe-data-protection-privacy-standards-gdpr-general-protection-data-regulation/
+> Europe’s new data protection rules export privacy standards worldwide
+
 https://www.slideshare.net/sasvangent/gdpr-for-things-thingscon-amsterdam-2017
 > GDPR for Things - ThingsCon Amsterdam 2017
 
