@@ -20,6 +20,18 @@ http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 > The right to informational self-determination is not only granted for the sake of the individual, but also in the interest of the public, to guarantee a free and democratic communication order
 
 >  potentially harmful activities: Information collection; Information processing; Information dissemination; Distortion; Invasion
+
+http://jenpersson.com/the-internet-of-things/
+> Privacy is a human right. There can be no ethical model of discrimination based on any non-consensual invasion of privacy. Privacy is not something I should pay to have. You should not design products that reduce my rights. GDPR requires privacy-by-design and data protection by default. Now is that chance for IoT manufacturers to lead that shift towards higher standards.
+
+https://ico.org.uk/for-organisations/guide-to-the-general-data-protection-regulation-gdpr/
+> Guide to the General Data Protection Regulation (GDPR)
+
+http://www.eugdpr.org/key-changes.html
+> Data Subject Rights: Breach Notification; Right to Access; Right to be Forgotten; Data Portability; Privacy by Design; Data Protection Officers
+
+https://www.slideshare.net/sasvangent/gdpr-for-things-thingscon-amsterdam-2017
+> GDPR for Things - ThingsCon Amsterdam 2017
 ## Interoperability
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
