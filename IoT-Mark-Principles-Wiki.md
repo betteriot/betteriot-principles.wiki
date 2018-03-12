@@ -9,7 +9,8 @@ A semi-structured collection of background material.
 - http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 - 
 ## Interoperability
-- 
+- https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
+    It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in working with manufacturers to bring innovative medical devices to patients who need them, interoperability is an indispensable concept.
 ## Openness
 - 
 ## Data Governance
