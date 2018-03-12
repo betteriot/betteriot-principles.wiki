@@ -26,7 +26,7 @@ https://opensource.org/osd
 > **The Open Source Definition** - Open source doesn't just mean access to the source code. The distribution terms of open-source software must comply with the following criteria: Free Redistribution; Source Code; Derived Works; Integrity of The Author's Source Code; No Discrimination Against Persons or Groups; No Discrimination Against Fields of Endeavor; Distribution of License; License Must Not Be Specific to a Product; License Must Not Restrict Other Software; License Must Be Technology-Neutral
 
 http://choosealicense.org/
-> 
+> I want it simple and permissive: [MIT License](https://choosealicense.com/licenses/mit/) […] I'm concerned about patents: [Apache License 2.0](https://choosealicense.com/licenses/apache-2.0/) […] I care about sharing improvements: [GNU GPLv3](https://choosealicense.com/licenses/gpl-3.0/) […] More licenses are available.
 
 https://medium.com/@iotwatch/what-does-it-take-to-make-better-connected-products-1275565268ff
 > **Encouraging open sourceness but not imposing it**. This will polarise many in the open source hardware community but the strength of the mark will be in being able to be adopted in a commercial environment where people do have to make money, either through their IP over the hardware or the software. We have to be able to inspire people to do things in a better way, but not force them to.
