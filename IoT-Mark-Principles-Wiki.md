@@ -24,7 +24,6 @@ https://www.tesla.com/blog/all-our-patent-are-belong-you
 
 ### Examples
 [Nest](https://nest.com/) is based on opensource https://nest.com/legal/compliance/
-
 [Safecast](https://safecast.org/) is open hardware & open source software & open data https://github.com/Safecast/
 ## Data Governance
 ## Permissions & Ownership
