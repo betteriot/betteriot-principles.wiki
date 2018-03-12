@@ -35,6 +35,9 @@ http://choosealicense.org/
 https://medium.com/@iotwatch/what-does-it-take-to-make-better-connected-products-1275565268ff
 > **Encouraging open sourceness but not imposing it**. This will polarise many in the open source hardware community but the strength of the mark will be in being able to be adopted in a commercial environment where people do have to make money, either through their IP over the hardware or the software. We have to be able to inspire people to do things in a better way, but not force them to.
 
+https://bosch-si.com/iot-platform/iot-platform/open/iot.html, https://eclipse.org/org/press-release/20151003-bosch.php
+> Ecosystems are the key to succeeding in the IoT. Our IoT platform leverages open source and standards.
+
 https://blog.safecast.org/faq/licenses/, https://github.com/safecast
 > Safecast **data** is published under a **CC0** designation […] **hardware** developed by Safecast is **open source** […] **software** is licensed under the **MIT license** unless otherwise specified
 
