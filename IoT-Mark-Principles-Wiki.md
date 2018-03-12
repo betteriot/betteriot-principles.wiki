@@ -8,6 +8,7 @@ http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 > A simple reference model for connected products - Connected product; Device; Gateway; Backend; Client
 ## Privacy
 http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
+>  the term _privacy_ means very different things to people []
 ## Interoperability
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
@@ -27,7 +28,7 @@ https://medium.com/@iotwatch/what-does-it-take-to-make-better-connected-products
 > **Encouraging open sourceness but not imposing it**. This will polarise many in the open source hardware community but the strength of the mark will be in being able to be adopted in a commercial environment where people do have to make money, either through their IP over the hardware or the software. We have to be able to inspire people to do things in a better way, but not force them to.
 
 https://blog.safecast.org/faq/licenses/, https://github.com/safecast
-> Safecast data is published under a CC0 designation […] **hardware developed by Safecast is open source** […] Software is licensed under the MIT license unless otherwise specified
+> Safecast **data** is published under a **CC0** designation […] **hardware** developed by Safecast is **open source** […] **software** is licensed under the **MIT license** unless otherwise specified
 
 https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs
 > Usage […] Some of the the Logitech Harmony remotes includes a smart hub that contains a number of open source software packages.
