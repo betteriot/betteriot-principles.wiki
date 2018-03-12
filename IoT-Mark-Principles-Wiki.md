@@ -1,4 +1,3 @@
-# IoT Mark Principles Wiki
 CC BY-SA, iotmark.org
 
 A semi-structured collection of background material.
