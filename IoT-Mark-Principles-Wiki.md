@@ -65,7 +65,7 @@ https://www.tesla.com/blog/all-our-patent-are-belong-you
 https://theodi.org/about-the-odi/the-data-spectrum/
 > The Data Spectrum helps you understand the language of data: Closed; Shared; Open
 ![](https://theodi.org/wp-content/uploads/2018/02/Screen-Shot-2018-02-27-at-12.42.42.png)
-_CC BY, theodi.org_
+(CC BY, theodi.org)
 ## Permissions & Ownership
 ## Transparency
 ## Security
