@@ -5,7 +5,7 @@ A semi-structured collection of background material.
 https://docs.google.com/spreadsheets/d/1u-4g1XjtdYNaLhil1fSPzsw1v6OuTiTM3Mu0jaFEl1Q/edit?usp=sharing
 
 http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
-> Securing consumer trust in the IoT, Principles and Recommendations 2017
+> Securing consumer trust in the IoT, Principles and Recommendations 2017 - Connectivity and inclusion; Information and transparency; Ownership and use; Security and safety; Liability; Data protection and privacy online; Complaints handling and redress; Competition and choice; Lifecycle
 ## Definitions
 http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 > A simple reference model for connected products - Connected product; Device; Gateway; Backend; Client
