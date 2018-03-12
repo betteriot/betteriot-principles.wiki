@@ -20,6 +20,9 @@ http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 ## Interoperability
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
+
+https://github.com/alexa/avs-device-sdk
+> An [Apache 2.0 licensed] SDK for commercial device makers to integrate Alexa directly into connected products.
 ## Openness
 http://opendefinition.org/od/2.1/en/
 > **The Open Definition** makes precise the meaning of “open” with respect to knowledge, promoting a robust commons in which anyone may participate, and interoperability is maximized.
@@ -52,9 +55,6 @@ https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs
 
 https://www.amazon.com/gp/help/customer/display.html?nodeId=201626480 (Alexa Device), https://www.amazon.com/gp/help/customer/display.html?nodeId=200203720 (Kindle)
 > Amazon - Source Code Notice; In accordance with certain free and open source software licenses, Amazon is pleased to make available to you for download an archive file of machine readable source code
-
-https://github.com/alexa/avs-device-sdk
-> An [Apache 2.0 licensed] SDK for commercial device makers to integrate Alexa directly into connected products.
 
 https://eero.com/legal/open
 > Eero - Open source compliance
