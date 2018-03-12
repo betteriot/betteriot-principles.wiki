@@ -21,7 +21,7 @@ http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 
 >  potentially harmful activities: Information collection; Information processing; Information dissemination; Distortion; Invasion
 
-https://twitter.com/zeynep/status/958325186310307840
+https://twitter.com/zeynep/status/958325186310307840, https://www.nytimes.com/2018/01/30/opinion/strava-privacy.html
 >  The Strava debacle shows that individualized "informed consent" is not sufficient for data privacy. Given the complexity, companies cannot fully inform us, and thus we cannot fully consent. Data privacy is more a public good.
 
 http://jenpersson.com/the-internet-of-things/
