@@ -36,7 +36,7 @@ https://www.oshwa.org/definition/
 > **Open source hardware** is hardware whose design is made publicly available so that anyone can study, modify, distribute, make, and sell the design or hardware based on that design.
 
 http://certificate.oshwa.org/
-> **The Open Source Hardware Association Certification** was created in response to overwhelming demand for a clearer and more transparent method of identifying and marketing open source hardware products. The purpose of this certification is to provide an easy and straightforward way for producers to indicate that their products meet a uniform and well-defined standard for open-source compliance, benefiting both creators and consumers of these products.
+> **The Open Source Hardware Association Certification** was created in response to overwhelming demand for a clearer and more transparent method of identifying and marketing open source hardware products.
 
 https://medium.com/@iotwatch/what-does-it-take-to-make-better-connected-products-1275565268ff
 > **Encouraging open sourceness but not imposing it**. This will polarise many in the open source hardware community but the strength of the mark will be in being able to be adopted in a commercial environment where people do have to make money, either through their IP over the hardware or the software. We have to be able to inspire people to do things in a better way, but not force them to.
