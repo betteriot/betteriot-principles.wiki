@@ -39,6 +39,9 @@ https://www.politico.eu/article/europe-data-protection-privacy-standards-gdpr-ge
 https://www.slideshare.net/sasvangent/gdpr-for-things-thingscon-amsterdam-2017
 > GDPR for Things - ThingsCon Amsterdam 2017
 
+https://vimeo.com/255720097
+> Fiona Mc Andrew - Designing for privacy & ethics
+
 https://twitter.com/ameellio/status/964448613584850945, https://hbr.org/2018/02/research-a-strong-privacy-policy-can-save-your-company-millions
 > chart of Fortune 100 privacy policies
 
@@ -53,6 +56,9 @@ http://oro.open.ac.uk/47431/1/proceedings.pdf
 
 http://ec.europa.eu/justice/smedataprotect/index_en.htm
 > Find out what [GDPR] means for your SME.
+
+https://blog.chrisadams.me.uk/2018/02/21/omgdpr/
+> OMGDPR a GPDR-themed event in Berlin
 ## Interoperability
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
