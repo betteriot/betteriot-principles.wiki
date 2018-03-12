@@ -32,6 +32,10 @@ http://www.eugdpr.org/key-changes.html
 
 https://www.slideshare.net/sasvangent/gdpr-for-things-thingscon-amsterdam-2017
 > GDPR for Things - ThingsCon Amsterdam 2017
+
+http://www.azarask.in/blog/post/privacy-icons/, https://wiki.mozilla.org/Privacy_Icons
+> Aza Raskin's Privacy Icons
+
 ## Interoperability
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
