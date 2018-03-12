@@ -1,4 +1,4 @@
-CC BY-SA, iotmark.org
+CC BY-SA, [iotmark.org](http://iotmark.org/)
 
 A semi-structured collection of background material about https://github.com/openiotmark/iotmark-principles
 ## Similar initiatives
