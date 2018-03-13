@@ -151,6 +151,9 @@ https://www.enisa.europa.eu/publications/baseline-security-recommendations-for-i
 https://www.amazon.com/Technical-Foundations-Iot-Boris-Adryan/dp/163081251X
 > The Technical Foundations of IoT - Security Characteristic: Confidentiality; Integrity; Availability; Authentication; Access control; Non-repudiation
 
+https://www.din.de/en/getting-involved/standards-committees/nia/projects/wdc-proj:din21:282747019
+> Information Technology - security requirements for IoT devices within small Business - home environment
+
 https://tools.ietf.org/html/draft-moran-suit-architecture-00, https://www.bleepingcomputer.com/news/security/experts-propose-standard-for-iot-firmware-updates/
 > IETF, A Firmware Update Architecture for Internet of Things Devices
 
