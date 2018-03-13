@@ -125,7 +125,7 @@ https://theodi.org/about-the-odi/the-data-spectrum/
 > The Data Spectrum helps you understand the language of data: Closed; Shared; Open
 ![](https://theodi.org/wp-content/uploads/2018/02/Screen-Shot-2018-02-27-at-12.42.42.png)
 (CC BY, theodi.org)
-## Permissions & Ownership [⇢](https://github.com/openiotmark/iotmark-principles#permissions_ownership)
+## Permissions & Ownership [⇢](https://github.com/openiotmark/iotmark-principles#permissions--ownership)
 https://www.midata.coop/
 > Midata.coop enables citizens to securely store, manage and control access to their personal data by helping them to establish and own national/regional not-for-profit MIDATA cooperatives.
 
