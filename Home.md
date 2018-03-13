@@ -136,6 +136,13 @@ https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
 > Das Recht am eigenen Bild […] besagt, dass jeder Mensch grundsätzlich selbst darüber bestimmen darf, ob und in welchem Zusammenhang Bilder von ihm veröffentlicht werden.
 ## Transparency
 ## Security
+
+
+http://www.iiconsortium.org/pdf/Endpoint_Security_Best_Practices_Final_Mar_2018.pdf
+> Industrial Internet Consortium Endpoint Security Best Practices
+
+http://hackaday.com/2017/06/20/practical-iot-cryptography-on-the-espressif-esp8266/
+> Practical IoT Crypto on the Espressif ESP8266
 ## Lifecycle
 https://motherboard.vice.com/en_us/article/8xdp94/right-to-repair-california-bill
 > A California lawmaker is making the state the 18th in the country to consider legislation that would make it easier to fix your things.
@@ -144,6 +151,9 @@ http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+REPORT+A8-2017-
 > [EU motion] on a longer lifetime for products: benefits for consumers and companies
 (2016/2272(INI))
 > Designing robust, durable and high-quality products; Promoting repairability and longevity; Operating a usage-oriented economic model and supporting SMEs and employment in the EU; Ensuring better information for consumers; Measures on planned obsolescence; Protecting consumers against software obsolescence
+
+https://www.pentestpartners.com/security-blog/could-right-to-repair-heighten-the-risk-for-iot-and-smart-devices/
+> Could ‘Right to Repair’ heighten the risk for IoT and smart devices?
 
 http://widgets.weforum.org/iot4d/
 > The framework is [a] way of looking at IoT projects and their impact; it does not claim to be the most comprehensive or the most illustrative and it focuses only on the most prominent SDG being addressed by a given project.
