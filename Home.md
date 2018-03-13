@@ -137,7 +137,7 @@ https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
 ## Transparency
 ## Security
 https://iotsecurityfoundation.org/wp-content/uploads/2015/09/IoTSF-Establishing-Principles-for-IoT-Security-Download.pdf
-> IoT Security Foundation - Establishing Principles for Internet of Things Security
+> IoT Security Foundation - Establishing Principles for Internet of Things Security: Does the data need to be private? Does the data need to be trusted? Is the safe and/or timely arrival of data important? Is it necessary to restrict access to or control of the device? Is it necessary to update the software on the device? Will ownership of the device need to be managed or transferred in a secure manner? Does the data need to be audited?
 
 https://www.microsoft.com/en-us/research/project/sopris/, https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/SevenPropertiesofHighlySecureDevices.pdf
 > Properties of Highly Secure Devices - Hardware-based Root of Trust; Small Trusted Computing Base; Defense in Depth; Compartmentalization; Certificate-based Authentication; Renewable Security; Failure Reporting
