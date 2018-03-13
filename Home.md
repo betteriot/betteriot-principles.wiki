@@ -21,7 +21,7 @@ https://docs.google.com/spreadsheets/d/1u-4g1XjtdYNaLhil1fSPzsw1v6OuTiTM3Mu0jaFE
 ## Definitions
 http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 > A simple reference model for connected products - Connected product; Device; Gateway; Backend; Client
-## Privacy
+## Privacy [↗](https://github.com/openiotmark/iotmark-principles#privacy)
 http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 >  the term _privacy_ means very different things to people […] Solitude; Intimacy; Anonymity; Reserve
 
