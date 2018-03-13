@@ -143,7 +143,7 @@ https://www.microsoft.com/en-us/research/project/sopris/, https://www.microsoft.
 > Properties of Highly Secure Devices - Hardware-based Root of Trust; Small Trusted Computing Base; Defense in Depth; Compartmentalization; Certificate-based Authentication; Renewable Security; Failure Reporting
 
 https://www.enisa.europa.eu/publications/baseline-security-recommendations-for-iot
-> Baseline Security Recommendations for IoT — ENISA
+> ENISA Baseline Security Recommendations for IoT - Technical Measures: Hardware security; Trust and Integrity Management; Strong default security and privacy; Data protection and compliance; System safety and reliability; Secure Software / Firmware updates; Authentication; Authorisation; Access Control - Physical and Environmental security; Cryptography; Secure and trusted communications; Secure Interfaces and network services; Secure input and output handling; Logging; Monitoring and Auditing
 
 https://tools.ietf.org/html/draft-moran-suit-architecture-00
 > A Firmware Update Architecture for Internet of Things Devices
