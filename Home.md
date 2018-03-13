@@ -148,6 +148,9 @@ https://www.microsoft.com/en-us/research/project/sopris/, https://www.microsoft.
 https://www.enisa.europa.eu/publications/baseline-security-recommendations-for-iot
 > ENISA Baseline Security Recommendations for IoT - Technical Measures: Hardware security; Trust and Integrity Management; Strong default security and privacy; Data protection and compliance; System safety and reliability; Secure Software / Firmware updates; Authentication; Authorisation; Access Control - Physical and Environmental security; Cryptography; Secure and trusted communications; Secure Interfaces and network services; Secure input and output handling; Logging; Monitoring and Auditing
 
+https://www.amazon.com/Technical-Foundations-Iot-Boris-Adryan/dp/163081251X
+> The Technical Foundations of IoT - Security Characteristic: Confidentiality; Integrity; Availability; Authentication; Access control; Non-repudiation
+
 https://tools.ietf.org/html/draft-moran-suit-architecture-00, https://www.bleepingcomputer.com/news/security/experts-propose-standard-for-iot-firmware-updates/
 > IETF, A Firmware Update Architecture for Internet of Things Devices
 
