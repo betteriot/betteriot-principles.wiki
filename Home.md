@@ -148,17 +148,17 @@ https://www.microsoft.com/en-us/research/project/sopris/, https://www.microsoft.
 https://www.enisa.europa.eu/publications/baseline-security-recommendations-for-iot
 > ENISA Baseline Security Recommendations for IoT - Technical Measures: Hardware security; Trust and Integrity Management; Strong default security and privacy; Data protection and compliance; System safety and reliability; Secure Software / Firmware updates; Authentication; Authorisation; Access Control - Physical and Environmental security; Cryptography; Secure and trusted communications; Secure Interfaces and network services; Secure input and output handling; Logging; Monitoring and Auditing
 
-https://tools.ietf.org/html/draft-moran-suit-architecture-00
-> A Firmware Update Architecture for Internet of Things Devices
-
-https://www.bleepingcomputer.com/news/security/experts-propose-standard-for-iot-firmware-updates/
-> Security experts have filed a proposal with the Internet Engineering Task Force (IETF) that defines a secure framework for delivering firmware updates to Internet of Things (IoT) devices.
+https://tools.ietf.org/html/draft-moran-suit-architecture-00, https://www.bleepingcomputer.com/news/security/experts-propose-standard-for-iot-firmware-updates/
+> IETF, A Firmware Update Architecture for Internet of Things Devices
 
 http://www.iiconsortium.org/pdf/Endpoint_Security_Best_Practices_Final_Mar_2018.pdf
 > Industrial Internet Consortium Endpoint Security Best Practices
 
 http://www.landwehr.org/2015-03-haigh-landwehr-ieee.pdf
 > Building Code for Medical Device Software Security
+
+https://www.owasp.org/images/3/33/Automated-threat-handbook.pdf
+> OWASP Automated Threat Handbook for Web Applications
 
 https://34c3.cyber-itl.org/, https://34c3.cyber-itl.org/slides.pdf, https://www.youtube.com/watch?v=BufzX-zeZvQ
 > Cyber Independent Testing Lab, goals: Remain independent of vendor influence; *Automated*, comparable, quantitative analysis; Act as a consumer watchdog; Always bring data to the conversation
