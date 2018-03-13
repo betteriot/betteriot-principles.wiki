@@ -189,6 +189,7 @@ http://hackaday.com/2017/06/20/practical-iot-cryptography-on-the-espressif-esp82
 > Practical IoT Crypto on the Espressif ESP8266
 ## Lifecycle
 [IoT Mark Lifecycle ⇢](https://github.com/openiotmark/iotmark-principles#lifecycle)
+
 https://motherboard.vice.com/en_us/article/8xdp94/right-to-repair-california-bill
 > A California lawmaker is making the state the 18th in the country to consider legislation that would make it easier to fix your things.
 
