@@ -135,7 +135,9 @@ https://www.gov.uk/government/news/the-midata-vision-of-consumer-empowerment
 https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
 > Das Recht am eigenen Bild […] besagt, dass jeder Mensch grundsätzlich selbst darüber bestimmen darf, ob und in welchem Zusammenhang Bilder von ihm veröffentlicht werden.
 ## Transparency [⇢](https://github.com/openiotmark/iotmark-principles#transparency)
-## Security [⇢](https://github.com/openiotmark/iotmark-principles#security)
+## Security
+[⇢](https://github.com/openiotmark/iotmark-principles#security)
+
 https://www.particle.io/resources/securing-internet-of-things-products/
 > Security Checklist for the Internet of Things - Device Protocol Security (end-to-end); Hardware and Device Security; Cloud Security; Physical Security; Company Policies
 
