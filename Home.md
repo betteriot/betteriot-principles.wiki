@@ -136,6 +136,9 @@ https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
 > Das Recht am eigenen Bild […] besagt, dass jeder Mensch grundsätzlich selbst darüber bestimmen darf, ob und in welchem Zusammenhang Bilder von ihm veröffentlicht werden.
 ## Transparency
 ## Security
+https://www.enisa.europa.eu/publications/baseline-security-recommendations-for-iot
+> Baseline Security Recommendations for IoT — ENISA
+
 https://tools.ietf.org/html/draft-moran-suit-architecture-00
 > A Firmware Update Architecture for Internet of Things Devices
 
