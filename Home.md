@@ -136,7 +136,11 @@ https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
 > Das Recht am eigenen Bild […] besagt, dass jeder Mensch grundsätzlich selbst darüber bestimmen darf, ob und in welchem Zusammenhang Bilder von ihm veröffentlicht werden.
 ## Transparency
 ## Security
+https://tools.ietf.org/html/draft-moran-suit-architecture-00
+> A Firmware Update Architecture for Internet of Things Devices
 
+https://www.bleepingcomputer.com/news/security/experts-propose-standard-for-iot-firmware-updates/
+> Security experts have filed a proposal with the Internet Engineering Task Force (IETF) that defines a secure framework for delivering firmware updates to Internet of Things (IoT) devices.
 
 http://www.iiconsortium.org/pdf/Endpoint_Security_Best_Practices_Final_Mar_2018.pdf
 > Industrial Internet Consortium Endpoint Security Best Practices
