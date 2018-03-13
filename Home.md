@@ -157,6 +157,9 @@ https://www.din.de/en/getting-involved/standards-committees/nia/projects/wdc-pro
 https://tools.ietf.org/html/draft-moran-suit-architecture-00, https://www.bleepingcomputer.com/news/security/experts-propose-standard-for-iot-firmware-updates/
 > IETF, A Firmware Update Architecture for Internet of Things Devices
 
+https://www.owasp.org/index.php/OWASP_Internet_of_Things_Project
+> The OWASP Internet of Things Project is designed to help manufacturers, developers, and consumers better understand the security issues associated with the Internet of Things
+
 http://www.iiconsortium.org/pdf/Endpoint_Security_Best_Practices_Final_Mar_2018.pdf
 > Industrial Internet Consortium Endpoint Security Best Practices
 
