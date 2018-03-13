@@ -22,7 +22,7 @@ https://docs.google.com/spreadsheets/d/1u-4g1XjtdYNaLhil1fSPzsw1v6OuTiTM3Mu0jaFE
 http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 > A simple reference model for connected products - Connected product; Device; Gateway; Backend; Client
 ## Privacy
-[⇢ IoT Mark Privacy](https://github.com/openiotmark/iotmark-principles#privacy)
+[IoT Mark Privacy ⇢](https://github.com/openiotmark/iotmark-principles#privacy)
 
 http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 >  the term _privacy_ means very different things to people […] Solitude; Intimacy; Anonymity; Reserve
@@ -79,7 +79,7 @@ https://www.eff.org/privacybadger
 https://www.acm.org/articles/bulletins/2018/march/usacm-statement-on-data-privacy, https://www.acm.org/binaries/content/assets/public-policy/2018_usacm_statement_preservingpersonalprivacy.pdf
 > 10 principles and practices for building data privacy into modern technological systems. […] Fairness; Transparency; Collection Limitation and Minimisation; Individual Control; Data Integrity and Quality; Data Security; Data Retention and Disposal; Privacy Enhancement; Management and Accountability; Risk	Management
 ## Interoperability
-[⇢ IoT Mark Interoperability](https://github.com/openiotmark/iotmark-principles#interoperability)
+[IoT Mark Interoperability ⇢](https://github.com/openiotmark/iotmark-principles#interoperability)
 
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
@@ -87,7 +87,7 @@ https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-gui
 https://github.com/alexa/avs-device-sdk
 > An [Apache 2.0 licensed] SDK for commercial device makers to integrate Alexa directly into connected products.
 ## Openness
-[⇢ IoT Mark Openness](https://github.com/openiotmark/iotmark-principles#openness)
+[IoT Mark Openness ⇢](https://github.com/openiotmark/iotmark-principles#openness)
 
 http://opendefinition.org/od/2.1/en/
 > **The Open Definition** makes precise the meaning of “open” with respect to knowledge, promoting a robust commons in which anyone may participate, and interoperability is maximized.
@@ -127,14 +127,15 @@ https://eero.com/legal/open
 https://www.tesla.com/blog/all-our-patent-are-belong-you
 > applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
 ## Data Governance
-[⇢ IoT Mark Data Governance](https://github.com/openiotmark/iotmark-principles#data-governance)
+[IoT Mark Data Governance ⇢](https://github.com/openiotmark/iotmark-principles#data-governance)
 
 https://theodi.org/about-the-odi/the-data-spectrum/
 > The Data Spectrum helps you understand the language of data: Closed; Shared; Open
 ![](https://theodi.org/wp-content/uploads/2018/02/Screen-Shot-2018-02-27-at-12.42.42.png)
 (CC BY, theodi.org)
 ## Permissions & Ownership
-[⇢ IoT Mark Permissions & Ownership](https://github.com/openiotmark/iotmark-principles#permissions--ownership)
+[IoT Mark Permissions & Ownership ⇢](https://github.com/openiotmark/iotmark-principles#permissions--ownership)
+
 https://www.midata.coop/
 > Midata.coop enables citizens to securely store, manage and control access to their personal data by helping them to establish and own national/regional not-for-profit MIDATA cooperatives.
 
@@ -144,9 +145,9 @@ https://www.gov.uk/government/news/the-midata-vision-of-consumer-empowerment
 https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
 > Das Recht am eigenen Bild […] besagt, dass jeder Mensch grundsätzlich selbst darüber bestimmen darf, ob und in welchem Zusammenhang Bilder von ihm veröffentlicht werden.
 ## Transparency
-[⇢ IoT Mark Transparency](https://github.com/openiotmark/iotmark-principles#transparency)
+[IoT Mark Transparency ⇢](https://github.com/openiotmark/iotmark-principles#transparency)
 ## Security
-[⇢ IoT Mark Security](https://github.com/openiotmark/iotmark-principles#security)
+[IoT Mark Security ⇢](https://github.com/openiotmark/iotmark-principles#security)
 
 https://www.particle.io/resources/securing-internet-of-things-products/
 > Security Checklist for the Internet of Things - Device Protocol Security (end-to-end); Hardware and Device Security; Cloud Security; Physical Security; Company Policies
@@ -187,7 +188,7 @@ https://34c3.cyber-itl.org/, https://34c3.cyber-itl.org/slides.pdf, https://www.
 http://hackaday.com/2017/06/20/practical-iot-cryptography-on-the-espressif-esp8266/
 > Practical IoT Crypto on the Espressif ESP8266
 ## Lifecycle
-[⇢ IoT Mark Lifecycle](https://github.com/openiotmark/iotmark-principles#lifecycle)
+[IoT Mark Lifecycle ⇢](https://github.com/openiotmark/iotmark-principles#lifecycle)
 https://motherboard.vice.com/en_us/article/8xdp94/right-to-repair-california-bill
 > A California lawmaker is making the state the 18th in the country to consider legislation that would make it easier to fix your things.
 
