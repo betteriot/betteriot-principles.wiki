@@ -136,6 +136,9 @@ https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
 > Das Recht am eigenen Bild […] besagt, dass jeder Mensch grundsätzlich selbst darüber bestimmen darf, ob und in welchem Zusammenhang Bilder von ihm veröffentlicht werden.
 ## Transparency
 ## Security
+https://www.particle.io/resources/securing-internet-of-things-products/
+> Security Checklist for the Internet of Things - Device Protocol Security (end-to-end); Hardware and Device Security; Cloud Security; Physical Security; Company Policies
+
 https://iotsecurityfoundation.org/wp-content/uploads/2015/09/IoTSF-Establishing-Principles-for-IoT-Security-Download.pdf
 > IoT Security Foundation - Establishing Principles for Internet of Things Security: Does the data need to be private? Does the data need to be trusted? Is the safe and/or timely arrival of data important? Is it necessary to restrict access to or control of the device? Is it necessary to update the software on the device? Will ownership of the device need to be managed or transferred in a secure manner? Does the data need to be audited?
 
