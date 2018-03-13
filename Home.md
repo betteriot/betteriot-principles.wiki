@@ -136,6 +136,12 @@ https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
 > Das Recht am eigenen Bild […] besagt, dass jeder Mensch grundsätzlich selbst darüber bestimmen darf, ob und in welchem Zusammenhang Bilder von ihm veröffentlicht werden.
 ## Transparency
 ## Security
+https://iotsecurityfoundation.org/wp-content/uploads/2015/09/IoTSF-Establishing-Principles-for-IoT-Security-Download.pdf
+> IoT Security Foundation - Establishing Principles for Internet of Things Security
+
+https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/SevenPropertiesofHighlySecureDevices.pdf
+> Properties of Highly Secure Devices
+
 https://www.enisa.europa.eu/publications/baseline-security-recommendations-for-iot
 > Baseline Security Recommendations for IoT — ENISA
 
