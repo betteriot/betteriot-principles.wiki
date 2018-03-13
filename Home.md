@@ -154,6 +154,12 @@ https://www.bleepingcomputer.com/news/security/experts-propose-standard-for-iot-
 http://www.iiconsortium.org/pdf/Endpoint_Security_Best_Practices_Final_Mar_2018.pdf
 > Industrial Internet Consortium Endpoint Security Best Practices
 
+http://www.landwehr.org/2015-03-haigh-landwehr-ieee.pdf
+> Building Code for Medical Device Software Security
+
+https://34c3.cyber-itl.org/
+> Cyber Independent Testing Lab, goals: Remain independent of vendor influence; *Automated*, comparable, quantitative analysis;Act as a consumer watchdog; Always bring data to the conversation
+
 http://hackaday.com/2017/06/20/practical-iot-cryptography-on-the-espressif-esp8266/
 > Practical IoT Crypto on the Espressif ESP8266
 ## Lifecycle
