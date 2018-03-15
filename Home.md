@@ -213,7 +213,7 @@ http://safecast.org/
 - Openness: https://blog.safecast.org/faq/licenses/ (open hardware, open source, open data)
 
 http://logitech.com/
-- Openness: https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs (open source compliance)
+- Security: https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs (open source compliance)
 
 https://www.amazon.com/ Alexa
 - Security: https://www.amazon.com/gp/help/customer/display.html?nodeId=201626480 (device open source compliance)
