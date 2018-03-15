@@ -219,7 +219,7 @@ https://www.fairphone.com/
 
 https://thethingsnetwork.org/
 - Openness: https://github.com/TheThingsNetwork/ttn (open hardware device & gateway, open source device, gateway & backend)
-- Interoperability: https://www.thethingsnetwork.org/docs/ (documented API, standard protocols)
+- Interoperability: https://www.thethingsnetwork.org/docs/ (documented API, standard protocols), https://www.thethingsnetwork.org/docs/devices/bestpractices.html (Best practices for device development)
 
 http://safecast.org/
 - Openness: https://blog.safecast.org/faq/licenses/ (open hardware, open source, open data)
