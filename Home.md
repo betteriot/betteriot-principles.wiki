@@ -222,7 +222,7 @@ http://logitech.com/
 
 https://www.amazon.com/ Alexa
 - Security: https://www.amazon.com/gp/help/customer/display.html?nodeId=201626480 (device open source compliance)
-- Interoperability: https://developer.amazon.com/alexa-skills-kit (build custom skills), https://developer.amazon.com/alexa-voice-service (integrate other devices with backend)
+- Interop: https://developer.amazon.com/alexa-skills-kit (build custom skills), https://developer.amazon.com/alexa-voice-service (integrate other devices with backend)
 
 https://www.amazon.com/ Kindle
 - Security: https://www.amazon.com/gp/help/customer/display.html?nodeId=200203720 (open source compliance)
