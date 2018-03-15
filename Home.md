@@ -40,6 +40,9 @@ http://jenpersson.com/the-internet-of-things/
 https://ico.org.uk/for-organisations/guide-to-the-general-data-protection-regulation-gdpr/
 > Guide to the General Data Protection Regulation (GDPR)
 
+https://coopdigitalblog.files.wordpress.com/2017/11/co-op_digital_gdpr_rights_posters_a3_print.pdf
+> GDPR rights poster - The right to view your data; The right to be informed; The right to be forgotten; The right to move your data; The right to say no; The right to limit how your data is used; The right to make changes to your data; Th right to human-made decision making
+
 http://www.eugdpr.org/key-changes.html
 > Data Subject Rights: Breach Notification; Right to Access; Right to be Forgotten; Data Portability; Privacy by Design; Data Protection Officers
 
