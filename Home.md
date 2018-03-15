@@ -215,5 +215,5 @@ https://thethingsnetwork.org/
 - Openness: https://github.com/TheThingsNetwork/ttn (open hardware device & gateway, open source device, gateway & backend)
 - Interoperability: https://www.thethingsnetwork.org/docs/ (documented API, standard protocols)
 
-https://github.com/TheThingsNetwork/ttn
+http://safecast.org/
 - Openness: open hardware, open source, open data
