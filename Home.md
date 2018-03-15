@@ -224,3 +224,6 @@ https://www.amazon.com/ Kindle
 
 https://eero.com/
 - Security: https://eero.com/legal/open (open source compliance)
+
+https://www.eclipse.org/smarthome/
+- Openness: https://github.com/eclipse/smarthome (open source backend), https://www.qivicon.com/en/ (commercial backend based on Eclipse SmartHome)
