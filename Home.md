@@ -173,6 +173,9 @@ https://www.enisa.europa.eu/publications/baseline-security-recommendations-for-i
 https://www.amazon.com/Technical-Foundations-Iot-Boris-Adryan/dp/163081251X
 > The Technical Foundations of IoT - Security Characteristic: Confidentiality; Integrity; Availability; Authentication; Access control; Non-repudiation
 
+https://www.pentestpartners.com/security-blog/why-is-consumer-iot-insecure/
+> Why is consumer IoT insecure? No one even thinks about security, or assumes that someone else in the supply chain addressed it; We’ll fix the problem once it’s shipped; We don’t have any money left for security; Do you recall the product and go bust, or carry on shipping regardless?; A lack of standards and guidance; IoT vendors that don’t care about security
+
 https://www.din.de/en/getting-involved/standards-committees/nia/projects/wdc-proj:din21:282747019
 > Information Technology - security requirements for IoT devices within small Business - home environment
 
