@@ -16,6 +16,9 @@ http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
 https://www.thewavingcat.com/iot-trustmark/
 > A Trustmark for IoT - Good data practices; Good security practices; Openness; Lifecycle management; Establishing that the producing organization is trustworthy
 
+https://www.crowdsupply.com/about
+> Proclamation of user rights: Curiosity; Independence; Association; Longevity; Transfer; Discourse; Privacy; Security
+
 https://docs.google.com/spreadsheets/d/1u-4g1XjtdYNaLhil1fSPzsw1v6OuTiTM3Mu0jaFEl1Q/edit?usp=sharing
 > Landscape of 30+ similar initiatives
 ## Definitions
