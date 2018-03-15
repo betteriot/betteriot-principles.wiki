@@ -232,38 +232,48 @@ http://widgets.weforum.org/iot4d/
 > The framework is [a] way of looking at IoT projects and their impact; it does not claim to be the most comprehensive or the most illustrative and it focuses only on the most prominent SDG being addressed by a given project.
 
 ## Examples
-https://www.fairphone.com/
+Fairphone 2 modular smartphone
+- https://www.fairphone.com/
 - Lifecycle: https://support.fairphone.com/hc/en-us/articles/211437743 (Fairphone 2 repair price list & FAQ), https://www.ifixit.com/smartphone-repairability (Fairphone 2 got iFixit repairability score 10/10)
 
-https://thethingsnetwork.org/
+TheThingsNetwork LoRaWAN infrastructure
+- https://thethingsnetwork.org/
 - Openness: https://github.com/TheThingsNetwork/ttn (open hardware device & gateway, open source device, gateway & backend)
 - Interoperability: https://www.thethingsnetwork.org/docs/ (documented API, standard protocols), https://www.thethingsnetwork.org/docs/devices/bestpractices.html (Best practices for device development)
 
-http://safecast.org/
+Safecast radiation sensor
+- http://safecast.org/
 - Openness: https://blog.safecast.org/faq/licenses/ (open hardware, open source, open data)
 
-http://wwww.meethue.com/ Philips Hue
+Philips Hue connected lamp
+- http://wwww.meethue.com/
 - Privacy: http://www2.meethue.com/en-us/privacy-policy/
 - Security: http://www.lighting.philips.com/main/company/about/product-security.html
 - Interoperability: https://www.developers.meethue.com/philips-hue-api, https://www.developers.meethue.com/documentation/terms-use and http://www2.meethue.com/en-us/friends-of-hue/, but also http://hackaday.com/2015/12/15/philips-says-no-internet-of-things-for-you/ (now reverted)
 - Ownership http://www2.meethue.com/en-us/privacy-policy/ > _Your Rights_
 - Business model: "Sell lamps", plus "We may share personal data with service providers, business partners and other trusted affiliates of Philips Lighting, consistent with applicable law and Philips Privacy Rules."
 
-http://logitech.com/ Logitech Harmony Hub
+Logitech Harmony Hub
+- http://logitech.com/
 - Security: https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs (open source compliance)
 
-https://www.kickstarter.com/projects/aiforeveryone/mycroft-mark-ii-the-open-voice-assistant
+Mycroft Voice Assistant
+- https://www.kickstarter.com/projects/aiforeveryone/mycroft-mark-ii-the-open-voice-assistant
 - Openness: https://github.com/MycroftAI, "The open answer to Amazon Echo and Google Home. Mycroft brings you the power of voice while maintaining privacy and data independence."
 
-https://www.amazon.com/ Amazon Alexa
+Amazon Alexa
+- https://www.amazon.com/
 - Security: https://www.amazon.com/gp/help/customer/display.html?nodeId=201626480 (device open source compliance)
 - Interoperability: https://developer.amazon.com/alexa-skills-kit (build custom skills), https://developer.amazon.com/alexa-voice-service (integrate other devices with backend)
 
-https://www.amazon.com/ Amazon Kindle
+Amazon Kindle
+- https://www.amazon.com/
 - Security: https://www.amazon.com/gp/help/customer/display.html?nodeId=200203720 (open source compliance)
 
-https://eero.com/
+Eero WiFi System
+- https://eero.com/
 - Security: https://eero.com/legal/open (open source compliance)
 
-https://www.eclipse.org/smarthome/
+Eclipse Smarthome
+- https://www.eclipse.org/smarthome/
 - Openness: https://github.com/eclipse/smarthome (open source backend), https://www.qivicon.com/en/ (commercial backend based on Eclipse SmartHome)
