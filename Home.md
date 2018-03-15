@@ -209,3 +209,6 @@ https://www.pentestpartners.com/security-blog/could-right-to-repair-heighten-the
 
 http://widgets.weforum.org/iot4d/
 > The framework is [a] way of looking at IoT projects and their impact; it does not claim to be the most comprehensive or the most illustrative and it focuses only on the most prominent SDG being addressed by a given project.
+
+## Examples
+https://thethingsnetwork.org/, https://github.com/TheThingsNetwork/ttn (Open hardware, open source gateway & backend)
