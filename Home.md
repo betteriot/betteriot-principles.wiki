@@ -1,13 +1,13 @@
 # IoT Mark Principles Wiki
 A semi-structured collection of background material. Licensed [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/), [iotmark.org](http://iotmark.org/) 
 ## Versions
-https://github.com/openiotmark/iotmark-principles (most recent)
+Main document
+- https://github.com/openiotmark/iotmark-principles (most recent)
+- https://github.com/openiotmark/iotmark-principles/tree/v20180309
+- https://github.com/openiotmark/iotmark-principles/tree/v20171018
 
-https://github.com/openiotmark/iotmark-principles/tree/v20180309
-
-https://github.com/openiotmark/iotmark-principles/tree/v20171018
-
-https://github.com/openiotmark/iotmark-principles/tree/mozfest-2017
+Branches
+- https://github.com/openiotmark/iotmark-principles/tree/mozfest-2017
 
 ## Talks & Workshops
 TheThingsConference 2018 Amsterdam workshop
