@@ -207,10 +207,15 @@ http://widgets.weforum.org/iot4d/
 ## Examples
 https://thethingsnetwork.org/
 - Openness: https://github.com/TheThingsNetwork/ttn (open hardware device & gateway, open source device, gateway & backend)
-- Interoperability: https://www.thethingsnetwork.org/docs/ (documented API, standard protocols)
+- Interop: https://www.thethingsnetwork.org/docs/ (documented API, standard protocols)
 
 http://safecast.org/
 - Openness: https://blog.safecast.org/faq/licenses/ (open hardware, open source, open data)
+
+http://wwww.meethue.com/en-US
+- Privacy: http://www2.meethue.com/en-us/privacy-policy/
+- Security: http://www.lighting.philips.com/main/company/about/product-security.html
+- Interop: https://www.developers.meethue.com/philips-hue-api, https://www.developers.meethue.com/documentation/terms-use and http://www2.meethue.com/en-us/friends-of-hue/, but also http://hackaday.com/2015/12/15/philips-says-no-internet-of-things-for-you/ (now reverted)
 
 http://logitech.com/
 - Security: https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs (open source compliance)
