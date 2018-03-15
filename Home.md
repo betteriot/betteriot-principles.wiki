@@ -212,7 +212,7 @@ http://widgets.weforum.org/iot4d/
 
 ## Examples
 https://www.fairphone.com/
-- Lifecycle: https://www.ifixit.com/smartphone-repairability (Fairphone 2 got repairability score 10/10)
+- Lifecycle: https://support.fairphone.com/hc/en-us/articles/211437743 (Fairphone 2 repair price list & FAQ), https://www.ifixit.com/smartphone-repairability (Fairphone 2 got repairability score 10/10)
 
 https://thethingsnetwork.org/
 - Openness: https://github.com/TheThingsNetwork/ttn (open hardware device & gateway, open source device, gateway & backend)
