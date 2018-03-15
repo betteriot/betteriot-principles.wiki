@@ -14,7 +14,7 @@ http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
 > Securing consumer trust in the IoT, Principles and Recommendations 2017 - Connectivity and inclusion; Information and transparency; Ownership and use; Security and safety; Liability; Data protection and privacy online; Complaints handling and redress; Competition and choice; Lifecycle
 
 https://harper.wirelessink.com/2006/02/15/everyware-the-dawning-age-of-ubiquitous-computing/
-> Everyware - Principles: Do no harm; Default to harmlessnes; Be self-disclosing; Be conservative of face; Be conservative of time; Be deniable
+> Everyware Principles - Do no harm; Default to harmlessnes; Be self-disclosing; Be conservative of face; Be conservative of time; Be deniable
 
 https://www.thewavingcat.com/iot-trustmark/
 > A Trustmark for IoT - Good data practices; Good security practices; Openness; Lifecycle management; Establishing that the producing organization is trustworthy
