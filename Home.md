@@ -9,7 +9,7 @@ https://github.com/openiotmark/iotmark-principles/tree/v20171018
 
 https://github.com/openiotmark/iotmark-principles/tree/mozfest-2017
 
-## Presentations & Workshop Materials
+## Talks & Workshops
 TheThingsConference 2018 Amsterdam workshop
 - http://www.tamberg.org/ttnconf/2018/IoTMark.pdf
 - http://www.tamberg.org/ttnconf/2018/IoTMarkWorkshopResults.pdf
