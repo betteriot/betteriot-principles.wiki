@@ -24,6 +24,11 @@ https://www.crowdsupply.com/about
 
 https://docs.google.com/spreadsheets/d/1u-4g1XjtdYNaLhil1fSPzsw1v6OuTiTM3Mu0jaFEl1Q/edit?usp=sharing
 > Landscape of 30+ similar initiatives
+
+## Governance
+https://people.dsv.su.se/~jpalme/ietf/golden-rule/
+> IETF Golden Rules - Be liberal in what you accept, and conservative in what you send; Do not munge forwarded data; Modify as late as possible; Leave nothing undefined; Cause no harm; Keep it simple, stupid; No voting, rough consensus; Plain ASCII text is enough
+
 ## Definitions
 http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 > A simple reference model for connected products - Connected product; Device; Gateway; Backend; Client
