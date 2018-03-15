@@ -43,7 +43,7 @@ https://ico.org.uk/for-organisations/guide-to-the-general-data-protection-regula
 https://coopdigitalblog.files.wordpress.com/2017/11/co-op_digital_gdpr_rights_posters_a3_print.pdf
 > GDPR rights poster - The right to view your data; The right to be informed; The right to be forgotten; The right to move your data; The right to say no; The right to limit how your data is used; The right to make changes to your data; Th right to human-made decision making
 
-http://www.eugdpr.org/key-changes.html
+https://www.eugdpr.org/, http://www.eugdpr.org/key-changes.html
 > Data Subject Rights: Breach Notification; Right to Access; Right to be Forgotten; Data Portability; Privacy by Design; Data Protection Officers
 
 https://www.politico.eu/article/europe-data-protection-privacy-standards-gdpr-general-protection-data-regulation/
@@ -68,10 +68,13 @@ http://oro.open.ac.uk/47431/1/proceedings.pdf
 > Privacy-by-Design Framework for Assessing Internet of Things Applications and Platforms
 
 http://ec.europa.eu/justice/smedataprotect/index_en.htm
-> Find out what [GDPR] means for your SME.
+> Find out what GDPR means for your SME.
 
 https://blog.chrisadams.me.uk/2018/02/21/omgdpr/
 > OMGDPR a GPDR-themed event in Berlin
+
+https://iotbusinessnews.com/2018/02/26/79400-gdpr-iot-problem-consent/
+> GDPR And IoT – The Problem Of Consent
 
 https://privacyscore.org/, https://privacyscore.org/site/17907/, https://arxiv.org/abs/1705.05139
 > PrivacyScore can only report on technical security and privacy measures that can be analyzed automatically. In particular, we do not analyze privacy policies, whether informed consent was obtained, etc. This may change in the future.
