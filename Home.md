@@ -212,21 +212,21 @@ https://thethingsnetwork.org/
 http://safecast.org/
 - Openness: https://blog.safecast.org/faq/licenses/ (open hardware, open source, open data)
 
-http://wwww.meethue.com/en-US
+http://wwww.meethue.com/ Philips Hue
 - Privacy: http://www2.meethue.com/en-us/privacy-policy/
 - Security: http://www.lighting.philips.com/main/company/about/product-security.html
 - Interop: https://www.developers.meethue.com/philips-hue-api, https://www.developers.meethue.com/documentation/terms-use and http://www2.meethue.com/en-us/friends-of-hue/, but also http://hackaday.com/2015/12/15/philips-says-no-internet-of-things-for-you/ (now reverted)
 - Ownership http://www2.meethue.com/en-us/privacy-policy/ > _Your Rights_
 - Business model: "Sell lamps", plus "We may share personal data with service providers, business partners and other trusted affiliates of Philips Lighting, consistent with applicable law and Philips Privacy Rules."
 
-http://logitech.com/
+http://logitech.com/ Logitech Harmony Hub
 - Security: https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs (open source compliance)
 
-https://www.amazon.com/ Alexa
+https://www.amazon.com/ Amazon Alexa
 - Security: https://www.amazon.com/gp/help/customer/display.html?nodeId=201626480 (device open source compliance)
 - Interop: https://developer.amazon.com/alexa-skills-kit (build custom skills), https://developer.amazon.com/alexa-voice-service (integrate other devices with backend)
 
-https://www.amazon.com/ Kindle
+https://www.amazon.com/ Amazon Kindle
 - Security: https://www.amazon.com/gp/help/customer/display.html?nodeId=200203720 (open source compliance)
 
 https://eero.com/
