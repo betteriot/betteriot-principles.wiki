@@ -139,6 +139,9 @@ https://theodi.org/about-the-odi/the-data-spectrum/
 ## Permissions & Ownership
 [IoT Mark Permissions & Ownership ⇢](https://github.com/openiotmark/iotmark-principles#permissions--ownership)
 
+https://mailchi.mp/iotpodcast/stacey-on-iot-iot-will-break-our-legal-system?e=50b07adfc6
+> Tech law is taking over your your home and garage
+
 https://www.midata.coop/
 > Midata.coop enables citizens to securely store, manage and control access to their personal data by helping them to establish and own national/regional not-for-profit MIDATA cooperatives.
 
