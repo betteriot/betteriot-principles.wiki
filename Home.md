@@ -216,6 +216,8 @@ http://wwww.meethue.com/en-US
 - Privacy: http://www2.meethue.com/en-us/privacy-policy/
 - Security: http://www.lighting.philips.com/main/company/about/product-security.html
 - Interop: https://www.developers.meethue.com/philips-hue-api, https://www.developers.meethue.com/documentation/terms-use and http://www2.meethue.com/en-us/friends-of-hue/, but also http://hackaday.com/2015/12/15/philips-says-no-internet-of-things-for-you/ (now reverted)
+- Ownership http://www2.meethue.com/en-us/privacy-policy/ > _Your Rights_
+- Business model: "Sell lamps", plus "We may share personal data with service providers, business partners and other trusted affiliates of Philips Lighting, consistent with applicable law and Philips Privacy Rules."
 
 http://logitech.com/
 - Security: https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs (open source compliance)
