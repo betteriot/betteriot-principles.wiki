@@ -235,7 +235,7 @@ http://logitech.com/ Logitech Harmony Hub
 - Security: https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs (open source compliance)
 
 https://www.kickstarter.com/projects/aiforeveryone/mycroft-mark-ii-the-open-voice-assistant
-- Openness: "The open answer to Amazon Echo and Google Home. Mycroft brings you the power of voice while maintaining privacy and data independence."
+- Openness: https://github.com/MycroftAI, "The open answer to Amazon Echo and Google Home. Mycroft brings you the power of voice while maintaining privacy and data independence."
 
 https://www.amazon.com/ Amazon Alexa
 - Security: https://www.amazon.com/gp/help/customer/display.html?nodeId=201626480 (device open source compliance)
