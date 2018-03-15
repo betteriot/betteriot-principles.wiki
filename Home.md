@@ -216,4 +216,4 @@ https://thethingsnetwork.org/
 - Interoperability: https://www.thethingsnetwork.org/docs/ (documented API, standard protocols)
 
 http://safecast.org/
-- Openness: open hardware, open source, open data
+- Openness: https://blog.safecast.org/faq/licenses/ (open hardware, open source, open data)
