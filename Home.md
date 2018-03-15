@@ -9,6 +9,16 @@ https://github.com/openiotmark/iotmark-principles/tree/v20171018
 
 https://github.com/openiotmark/iotmark-principles/tree/mozfest-2017
 
+## Presentations & Workshop Materials
+TheThingsConference 2018 Amsterdam workshop
+- http://www.tamberg.org/ttnconf/2018/IoTMark.pdf
+- http://www.tamberg.org/ttnconf/2018/IoTMarkWorkshopResults.pdf
+
+AdaCon 2017 Malmö talk
+- https://www.slideshare.net/designswarm/open-iotmark-certification-mark
+
+ThingsConAMS 2017 Amsterdam workshop
+- https://docs.google.com/spreadsheets/d/1f5jcA8HDq_ZRUJpzTE-NdOCchjxGSGtexts2xnJRLGo/edit?usp=sharing
 ## Similar initiatives
 http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
 > Securing consumer trust in the IoT, Principles and Recommendations 2017 - Connectivity and inclusion; Information and transparency; Ownership and use; Security and safety; Liability; Data protection and privacy online; Complaints handling and redress; Competition and choice; Lifecycle
