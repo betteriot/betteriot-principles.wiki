@@ -211,6 +211,9 @@ http://widgets.weforum.org/iot4d/
 > The framework is [a] way of looking at IoT projects and their impact; it does not claim to be the most comprehensive or the most illustrative and it focuses only on the most prominent SDG being addressed by a given project.
 
 ## Examples
+https://www.fairphone.com/
+- Ownership: https://www.ifixit.com/smartphone-repairability (Fairphone 2 got repairability score 10/10)
+
 https://thethingsnetwork.org/
 - Openness: https://github.com/TheThingsNetwork/ttn (open hardware device & gateway, open source device, gateway & backend)
 - Interoperability: https://www.thethingsnetwork.org/docs/ (documented API, standard protocols)
