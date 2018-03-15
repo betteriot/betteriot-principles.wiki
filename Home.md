@@ -118,17 +118,11 @@ https://medium.com/@iotwatch/what-does-it-take-to-make-better-connected-products
 https://bosch-si.com/iot-platform/iot-platform/open/iot.html, https://eclipse.org/org/press-release/20151003-bosch.php
 > Ecosystems are the key to succeeding in the IoT. Our IoT platform leverages open source and standards.
 
+https://iot.eclipse.org/white-paper-industry-40
+> Open Source Software for Industry 4.0
+
 https://blog.safecast.org/faq/licenses/, https://github.com/safecast
 > Safecast **data** is published under a **CC0** designation […] **hardware** developed by Safecast is **open source** […] **software** is licensed under the **MIT license** unless otherwise specified
-
-https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs
-> Usage […] Some of the the Logitech Harmony remotes includes a smart hub that contains a number of open source software packages.
-
-https://www.amazon.com/gp/help/customer/display.html?nodeId=201626480 (Alexa Device), https://www.amazon.com/gp/help/customer/display.html?nodeId=200203720 (Kindle)
-> Amazon - Source Code Notice; In accordance with certain free and open source software licenses, Amazon is pleased to make available to you for download an archive file of machine readable source code
-
-https://eero.com/legal/open
-> Eero - Open source compliance
 
 https://www.tesla.com/blog/all-our-patent-are-belong-you
 > applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
@@ -217,3 +211,15 @@ https://thethingsnetwork.org/
 
 http://safecast.org/
 - Openness: https://blog.safecast.org/faq/licenses/ (open hardware, open source, open data)
+
+http://logitech.com/
+- Openness: https://opensource.logitech.com/opensource/index.php/Logitech_Harmony_Hubs (open source compliance)
+
+https://www.amazon.com/ Alexa device
+- Security: https://www.amazon.com/gp/help/customer/display.html?nodeId=201626480 (open source compliance)
+
+https://www.amazon.com/ Kindle device
+- Security: https://www.amazon.com/gp/help/customer/display.html?nodeId=200203720 (open source compliance)
+
+https://eero.com/
+- Security: https://eero.com/legal/open (open source compliance)
