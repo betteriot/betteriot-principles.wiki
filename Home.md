@@ -10,7 +10,8 @@ Branches
 - https://github.com/openiotmark/iotmark-principles/tree/mozfest-2017
 
 ## Workshop material
-- https://github.com/openiotmark/iotmark-knowcards (Know Cards and IoT Mark Poster)
+Know Cards & Poster
+- https://github.com/openiotmark/iotmark-knowcards
 - https://github.com/openiotmark/iotmark-knowcards/raw/master/iotmark_poster_principles.pdf (Download)
 
 ## Workshops & talks
