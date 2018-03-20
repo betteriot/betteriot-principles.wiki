@@ -25,7 +25,8 @@ Know Cards & Poster
 AdaCon 2017 Malmö talk
 - https://www.slideshare.net/designswarm/open-iotmark-certification-mark
 
-[ThingsConAMS 2017](https://twitter.com/ThingsConAMS) Amsterdam workshop
+[ThingsConAMS 2017](https://www.thingscon.nl/sessions/building-trust-iot-marks/) Amsterdam workshop
+- https://iotmark.wordpress.com/2017/12/06/thingsconams-workshop/
 - https://docs.google.com/spreadsheets/d/1f5jcA8HDq_ZRUJpzTE-NdOCchjxGSGtexts2xnJRLGo/edit?usp=sharing
 ## Similar initiatives
 http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
