@@ -14,6 +14,9 @@ Branches
 - https://github.com/openiotmark/iotmark-knowcards/raw/master/iotmark_poster_principles.pdf (Download)
 
 ## Workshops & talks
+[PAIR UX Symposium 2018](https://sites.google.com/view/pair-ux-symposium-march-2018) Zürich [#PairUXZurich](https://twitter.com/hashtag/pairuxzurich?src=hash) talk
+- https://www.slideshare.net/designswarm/artificially-intelligent
+
 TheThingsConference 2018 Amsterdam workshop
 - http://www.tamberg.org/ttnconf/2018/IoTMark.pdf
 - http://www.tamberg.org/ttnconf/2018/IoTMarkWorkshopResults.pdf
