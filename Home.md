@@ -9,11 +9,11 @@ Main document
 Branches
 - https://github.com/openiotmark/iotmark-principles/tree/mozfest-2017
 
-## Material
+## Workshop Material
 - https://github.com/openiotmark/iotmark-knowcards (Know Cards and IoT Mark Poster)
 - https://github.com/openiotmark/iotmark-knowcards/raw/master/iotmark_poster_principles.pdf (Download)
 
-## Talks & Workshops
+## Workshops & Talks
 TheThingsConference 2018 Amsterdam workshop
 - http://www.tamberg.org/ttnconf/2018/IoTMark.pdf
 - http://www.tamberg.org/ttnconf/2018/IoTMarkWorkshopResults.pdf
