@@ -11,7 +11,7 @@ Branches
 
 ## Material
 - https://github.com/openiotmark/iotmark-knowcards (Know Cards and Poster)
-- https://github.com/openiotmark/iotmark-knowcards/raw/master/iotmark_poster_principles.pdf (Download)
+- https://github.com/openiotmark/iotmark-knowcards/raw/master/iotmark_poster_principles.pdf
 
 ## Talks & Workshops
 TheThingsConference 2018 Amsterdam workshop
