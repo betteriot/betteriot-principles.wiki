@@ -22,7 +22,7 @@ Know Cards & Poster
 - http://www.tamberg.org/ttnconf/2018/IoTMark.pdf
 - http://www.tamberg.org/ttnconf/2018/IoTMarkWorkshopResults.pdf
 
-[AdaCon 2017](https://adaconf.org/) Malmö talk
+[Ada_conf 2017](https://adaconf.org/) Malmö talk
 - https://www.slideshare.net/designswarm/open-iotmark-certification-mark
 
 [ThingsConAMS 2017](https://www.thingscon.nl/sessions/building-trust-iot-marks/) Amsterdam workshop
