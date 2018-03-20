@@ -41,10 +41,10 @@ https://www.thewavingcat.com/iot-trustmark/
 https://www.crowdsupply.com/about
 > Proclamation of user rights - Curiosity; Independence; Association; Longevity; Transfer; Discourse; Privacy; Security
 
-https://docs.google.com/spreadsheets/d/1u-4g1XjtdYNaLhil1fSPzsw1v6OuTiTM3Mu0jaFEl1Q/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1u-4g1XjtdYNaLhil1fSPzsw1v6OuTiTM3Mu0jaFEl1Q
 > IoT Mark Landscape of 30+ similar initiatives
 
-https://docs.google.com/document/d/1SN6hYeKe3eRK6x9D0Sr7GpCA4nirpyo3u68xG1A6NDs/edit
+https://docs.google.com/document/d/1SN6hYeKe3eRK6x9D0Sr7GpCA4nirpyo3u68xG1A6NDs
 > Doteveryone Ethical Tech Initiatives Directory
 
 ## Governance
