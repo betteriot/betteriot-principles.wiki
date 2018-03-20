@@ -17,14 +17,14 @@ Branches
 [PAIR UX Symposium 2018](https://sites.google.com/view/pair-ux-symposium-march-2018) Zürich talk
 - https://www.slideshare.net/designswarm/artificially-intelligent
 
-TheThingsConference 2018 Amsterdam workshop
+[TheThingsConference 2018](https://www.thethingsnetwork.org/conference/) Amsterdam workshop
 - http://www.tamberg.org/ttnconf/2018/IoTMark.pdf
 - http://www.tamberg.org/ttnconf/2018/IoTMarkWorkshopResults.pdf
 
 AdaCon 2017 Malmö talk
 - https://www.slideshare.net/designswarm/open-iotmark-certification-mark
 
-ThingsConAMS 2017 Amsterdam workshop
+[ThingsConAMS 2017](https://twitter.com/ThingsConAMS) Amsterdam workshop
 - https://docs.google.com/spreadsheets/d/1f5jcA8HDq_ZRUJpzTE-NdOCchjxGSGtexts2xnJRLGo/edit?usp=sharing
 ## Similar initiatives
 http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
