@@ -51,6 +51,9 @@ https://docs.google.com/document/d/1SN6hYeKe3eRK6x9D0Sr7GpCA4nirpyo3u68xG1A6NDs
 https://people.dsv.su.se/~jpalme/ietf/golden-rule/
 > IETF Golden Rules - Be liberal in what you accept, and conservative in what you send; Do not munge forwarded data; Modify as late as possible; Leave nothing undefined; Cause no harm; Keep it simple, stupid; No voting, rough consensus; Plain ASCII text is enough
 
+https://medium.com/doteveryone/the-tech-industry-needs-a-moral-compass-3ce1665a287f
+> And while software might love a standard, real life is messier and more extraordinary than any product backlog gives it credit for. We can’t solve this simply through process, by automating tests for “Ethical Acceptance” or creating simple “if this then that” rules; there isn’t a simple check and balance to make before a product or feature goes out the door— as an industry, we need to be continually monitoring, and thinking deeply and strategically, about the consequences of the decisions we make. We need to take responsibility.
+
 ## Definitions
 http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 > A simple reference model for connected products - Connected product; Device; Gateway; Backend; Client
