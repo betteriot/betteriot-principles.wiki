@@ -15,6 +15,9 @@ Know Cards & Poster
 - https://github.com/openiotmark/iotmark-knowcards/raw/master/iotmark_poster_principles.pdf (Download)
 
 ## Workshops & talks
+[FutureEverything](http://futureeverything.org/) [FutureSessions 2018](http://futureeverything.org/events/future-sessions-trust-invisible-agents/) Manchester talk
+- https://www.slideshare.net/designswarm/the-edge-of-concern-care-trust-and-good-in-a-connected-world
+
 [PAIR UX Symposium 2018](https://sites.google.com/view/pair-ux-symposium-march-2018) Zürich talk
 - https://www.slideshare.net/designswarm/artificially-intelligent
 
