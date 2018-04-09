@@ -16,6 +16,9 @@ Know Cards & Poster
 - https://github.com/openiotmark/iotmark-knowcards/raw/master/iotmark_poster_principles.pdf (Download)
 
 ## Workshops & talks
+[ThingsCon Salon](https://www.eventbrite.com/e/thingscon-salon-cologne-trust-cities-data-tickets-43136567635) Cologne talk
+- http://www.tamberg.org/thingscon/2018/IoTMarkThingsConCgn.pdf (w/ [.txt](http://www.tamberg.org/thingscon/2018/IoTMarkThingsConCgn.txt))
+
 [FutureEverything](http://futureeverything.org/) [FutureSessions 2018](http://futureeverything.org/events/future-sessions-trust-invisible-agents/) Manchester talk
 - https://www.slideshare.net/designswarm/the-edge-of-concern-care-trust-and-good-in-a-connected-world
 
