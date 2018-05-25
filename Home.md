@@ -223,6 +223,9 @@ https://tools.ietf.org/html/draft-moran-suit-architecture-00, https://www.bleepi
 https://www.owasp.org/index.php/OWASP_Internet_of_Things_Project
 > The OWASP Internet of Things Project is designed to help manufacturers, developers, and consumers better understand the security issues associated with the Internet of Things
 
+https://www.owasp.org/index.php/Principles_of_IoT_Security
+> Principles of IoT Security
+
 http://www.iiconsortium.org/pdf/Endpoint_Security_Best_Practices_Final_Mar_2018.pdf
 > Industrial Internet Consortium Endpoint Security Best Practices
 
