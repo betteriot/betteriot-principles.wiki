@@ -69,9 +69,7 @@ https://www.slideshare.net/peterbihr/towards-a-trustmark-for-iot-30-may-2018 (CC
 
 > We’re proposing a trustmark for IoT that increases transparency and empowers consumers to make better decisions.
 
-> This trustmark… • evaluates 5 key dimensions • is pledge-based • builds on veriﬁcation through publicly available documentation • (mostly) decentralized
-
-> It takes a holistic approach that goes beyond just the device and includes procedural and organizational aspects.
+> The approach of "self-assessed but veriﬁable" opens up trustmark-carrying products to public scrutiny in a similar way that open source software can be peer reviewed. Compliance with the trustmark is proven by providing publicly available documentation to answer (in a structured way) the questions that determine a product's compliance.
 
 ## Definitions
 http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
