@@ -63,6 +63,10 @@ https://medium.com/doteveryone/the-tech-industry-needs-a-moral-compass-3ce1665a2
 > And while software might love a standard, real life is messier and more extraordinary than any product backlog gives it credit for. We can’t solve this simply through process, by automating tests for “Ethical Acceptance” or creating simple “if this then that” rules; there isn’t a simple check and balance to make before a product or feature goes out the door— as an industry, we need to be continually monitoring, and thinking deeply and strategically, about the consequences of the decisions we make. We need to take responsibility.
 
 https://www.slideshare.net/peterbihr/towards-a-trustmark-for-iot-30-may-2018 (CC BY-SA 4.0)
+> Change is made through better day-to-day decisions
+> We believe that good ethics are good for business
+> This trustmark… • evaluates 5 key dimensions • is pledge-based • builds on veriﬁcation through publicly available documentation • (mostly) decentralized
+> It takes a holistic approach that goes beyond just the device and includes procedural and organizational aspects.
 
 ## Definitions
 http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
