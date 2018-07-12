@@ -260,6 +260,8 @@ http://www.europarl.europa.eu/sides/getDoc.do?pubRef=-//EP//TEXT+REPORT+A8-2017-
 (2016/2272(INI))
 > Designing robust, durable and high-quality products; Promoting repairability and longevity; Operating a usage-oriented economic model and supporting SMEs and employment in the EU; Ensuring better information for consumers; Measures on planned obsolescence; Protecting consumers against software obsolescence
 
+https://spectrum.ieee.org/green-tech/conservation/why-we-must-fight-for-the-right-to-repair-our-electronics
+
 https://www.pentestpartners.com/security-blog/could-right-to-repair-heighten-the-risk-for-iot-and-smart-devices/
 > Could ‘Right to Repair’ heighten the risk for IoT and smart devices?
 
