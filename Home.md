@@ -249,6 +249,9 @@ https://34c3.cyber-itl.org/, https://34c3.cyber-itl.org/slides.pdf, https://www.
 
 http://hackaday.com/2017/06/20/practical-iot-cryptography-on-the-espressif-esp8266/
 > Practical IoT Crypto on the Espressif ESP8266
+
+https://securingiot.projectsbyif.com/
+> Updating a device while ensuring others can’t; Controlling a device while ensuring others can’t; Protecting data sent from a device; Ensuring data from a device is genuine
 ## Lifecycle
 [IoT Mark Lifecycle ⇢](https://github.com/openiotmark/iotmark-principles#lifecycle)
 
