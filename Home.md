@@ -186,8 +186,8 @@ https://theodi.org/about-the-odi/the-data-spectrum/
 > The Data Spectrum helps you understand the language of data: Closed; Shared; Open
 ![](https://theodi.org/wp-content/uploads/2018/02/Screen-Shot-2018-02-27-at-12.42.42.png)
 (CC BY, theodi.org)
-## Permissions & Ownership
-[IoT Mark Permissions & Ownership ⇢](https://github.com/openiotmark/iotmark-principles#permissions--ownership)
+## Ownership
+[IoT Mark Ownership ⇢](https://github.com/openiotmark/iotmark-principles#ownership)
 
 https://mailchi.mp/iotpodcast/stacey-on-iot-iot-will-break-our-legal-system?e=50b07adfc6
 > Tech law is taking over your your home and garage
