@@ -76,7 +76,7 @@ http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 > A simple reference model for connected products - Connected product; Device; Gateway; Backend; Client
 
 http://mappingtheiot.polimi.it/
-> IoT Mapping Toolkit
+> Mapping the IoT Toolkit
 ## Privacy
 [IoT Mark Privacy ⇢](https://github.com/openiotmark/iotmark-principles#privacy)
 
