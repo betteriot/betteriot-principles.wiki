@@ -255,6 +255,15 @@ http://hackaday.com/2017/06/20/practical-iot-cryptography-on-the-espressif-esp82
 
 https://securingiot.projectsbyif.com/
 > Updating a device while ensuring others can’t; Controlling a device while ensuring others can’t; Protecting data sent from a device; Ensuring data from a device is genuine
+
+https://www.fda.gov/NewsEvents/Newsroom/PressAnnouncements/ucm622074.htm
+> Securing medical devices from cybersecurity threats cannot be achieved by one government agency alone. Every stakeholder—manufacturers, hospitals, health care providers, cybersecurity researchers and government entities – all have a unique role to play in addressing these modern challenges.
+
+https://www.fda.gov/downloads/MedicalDevices/DeviceRegulationandGuidance/GuidanceDocuments/UCM356190.pdf
+> premarket guidance identifies issues manufacturers should consider in the design and development of their medical device to ensure their product adequately addresses cybersecurity vulnerabilities.
+
+https://www.fda.gov/downloads/MedicalDevices/DeviceRegulationandGuidance/GuidanceDocuments/UCM482022.pdf
+> postmarket guidance outlines a risk-based framework manufacturers should use to ensure they can quickly and adequately respond to new cybersecurity threats once a device is in use.
 ## Lifecycle
 [IoT Mark Lifecycle ⇢](https://github.com/openiotmark/iotmark-principles#lifecycle)
 
