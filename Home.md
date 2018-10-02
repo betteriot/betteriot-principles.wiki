@@ -264,6 +264,9 @@ https://www.fda.gov/downloads/MedicalDevices/DeviceRegulationandGuidance/Guidanc
 
 https://www.fda.gov/downloads/MedicalDevices/DeviceRegulationandGuidance/GuidanceDocuments/UCM482022.pdf
 > postmarket guidance outlines a risk-based framework manufacturers should use to ensure they can quickly and adequately respond to new cybersecurity threats once a device is in use.
+
+https://www.mitre.org/sites/default/files/publications/pr-18-1550-Medical-Device-Cybersecurity-Playbook.pdf
+> Medical Device Cybersecurity Regional Incident Preparedness and Response Playbook (v1.0, Oct 2018)
 ## Lifecycle
 [IoT Mark Lifecycle ⇢](https://github.com/openiotmark/iotmark-principles#lifecycle)
 
