@@ -1,20 +1,20 @@
-# IoT Mark Principles Wiki
-A semi-structured collection of background material. Licensed [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/), [iotmark.org](http://iotmark.org/) 
+# Better IoT Principles Wiki
+A semi-structured collection of background material. Licensed [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/), [betteriot.org](http://betteriot.org/) 
 ## Versions
 Main document
-- https://github.com/openiotmark/iotmark-principles (most recent)
-- https://github.com/openiotmark/iotmark-principles/tree/v20180309
-- https://github.com/openiotmark/iotmark-principles/tree/v20171018
+- https://github.com/betteriot/betteriot-principles (most recent)
+- https://github.com/betteriot/betteriot-principles/tree/v20180309
+- https://github.com/betteriot/betteriot-principles/tree/v20171018
 
 Branches
-- https://github.com/openiotmark/iotmark-principles/tree/thingsconsaloncgn-2018
-- https://github.com/openiotmark/iotmark-principles/tree/futuresessions-2018
-- https://github.com/openiotmark/iotmark-principles/tree/mozfest-2017
+- https://github.com/betteriot/betteriot-principles/tree/thingsconsaloncgn-2018
+- https://github.com/betteriot/betteriot-principles/tree/futuresessions-2018
+- https://github.com/betteriot/betteriot-principles/tree/mozfest-2017
 
 ## Workshop material
 Know Cards & Poster
-- https://github.com/openiotmark/iotmark-knowcards
-- https://github.com/openiotmark/iotmark-knowcards/raw/master/iotmark_poster_principles.pdf (Download)
+- https://github.com/betteriot/betteriot-knowcards
+- https://github.com/betteriot/betteriot-knowcards/raw/master/iotmark_poster_principles.pdf (Download)
 
 ## Workshops & talks
 [ThingsCon Salon](https://www.eventbrite.com/e/thingscon-salon-cologne-trust-cities-data-tickets-43136567635) Cologne talk
@@ -34,7 +34,7 @@ Know Cards & Poster
 - https://www.slideshare.net/designswarm/open-iotmark-certification-mark
 
 [ThingsConAMS 2017](https://www.thingscon.nl/sessions/building-trust-iot-marks/) Amsterdam workshop
-- https://iotmark.wordpress.com/2017/12/06/thingsconams-workshop/
+- https://betteriot.wordpress.com/2017/12/06/thingsconams-workshop/
 - https://docs.google.com/spreadsheets/d/1f5jcA8HDq_ZRUJpzTE-NdOCchjxGSGtexts2xnJRLGo/edit?usp=sharing
 ## Similar initiatives
 http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
@@ -78,7 +78,7 @@ http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 http://mappingtheiot.polimi.it/
 > Mapping the IoT Toolkit
 ## Privacy
-[IoT Mark Privacy ⇢](https://github.com/openiotmark/iotmark-principles#privacy)
+[IoT Mark Privacy ⇢](https://github.com/betteriot/betteriot-principles#privacy)
 
 http://www.oreilly.com/iot/free/files/privacy-and-the-iot.pdf
 >  the term _privacy_ means very different things to people […] Solitude; Intimacy; Anonymity; Reserve
@@ -141,7 +141,7 @@ https://www.eff.org/privacybadger
 https://www.acm.org/articles/bulletins/2018/march/usacm-statement-on-data-privacy, https://www.acm.org/binaries/content/assets/public-policy/2018_usacm_statement_preservingpersonalprivacy.pdf
 > 10 principles and practices for building data privacy into modern technological systems. […] Fairness; Transparency; Collection Limitation and Minimisation; Individual Control; Data Integrity and Quality; Data Security; Data Retention and Disposal; Privacy Enhancement; Management and Accountability; Risk	Management
 ## Interoperability
-[IoT Mark Interoperability ⇢](https://github.com/openiotmark/iotmark-principles#interoperability)
+[IoT Mark Interoperability ⇢](https://github.com/betteriot/betteriot-principles#interoperability)
 
 https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-guidance-on-smart-safe-medical-device-interactions/
 > It’s not likely that medical device interoperability is a part of the everyday vocabulary of American consumers—and frankly, we hope it stays that way. At CDRH, we want patients and consumers to have confidence that medical devices work as intended without concern over how these devices operate together. But, in **working with manufacturers** to bring innovative medical devices to patients who need them, **interoperability is an indispensable concept**.
@@ -149,7 +149,7 @@ https://blogs.fda.gov/fdavoice/index.php/2017/09/interoperability-fdas-final-gui
 https://github.com/alexa/avs-device-sdk
 > An [Apache 2.0 licensed] SDK for commercial device makers to integrate Alexa directly into connected products.
 ## Openness
-[IoT Mark Openness ⇢](https://github.com/openiotmark/iotmark-principles#openness)
+[IoT Mark Openness ⇢](https://github.com/betteriot/betteriot-principles#openness)
 
 http://opendefinition.org/od/2.1/en/
 > **The Open Definition** makes precise the meaning of “open” with respect to knowledge, promoting a robust commons in which anyone may participate, and interoperability is maximized.
@@ -183,14 +183,14 @@ https://blog.safecast.org/faq/licenses/, https://github.com/safecast
 https://www.tesla.com/blog/all-our-patent-are-belong-you
 > applying the open source philosophy to our patents will strengthen rather than diminish Tesla’s position
 ## Data Governance
-[IoT Mark Data Governance ⇢](https://github.com/openiotmark/iotmark-principles#data-governance)
+[IoT Mark Data Governance ⇢](https://github.com/betteriot/betteriot-principles#data-governance)
 
 https://theodi.org/about-the-odi/the-data-spectrum/
 > The Data Spectrum helps you understand the language of data: Closed; Shared; Open
 ![](https://theodi.org/wp-content/uploads/2018/02/Screen-Shot-2018-02-27-at-12.42.42.png)
 (CC BY, theodi.org)
 ## Ownership
-[IoT Mark Ownership ⇢](https://github.com/openiotmark/iotmark-principles#ownership)
+[IoT Mark Ownership ⇢](https://github.com/betteriot/betteriot-principles#ownership)
 
 https://mailchi.mp/iotpodcast/stacey-on-iot-iot-will-break-our-legal-system?e=50b07adfc6
 > Tech law is taking over your your home and garage
@@ -204,9 +204,9 @@ https://www.gov.uk/government/news/the-midata-vision-of-consumer-empowerment
 https://de.wikipedia.org/wiki/Recht_am_eigenen_Bild
 > Das Recht am eigenen Bild […] besagt, dass jeder Mensch grundsätzlich selbst darüber bestimmen darf, ob und in welchem Zusammenhang Bilder von ihm veröffentlicht werden.
 ## Transparency
-[IoT Mark Transparency ⇢](https://github.com/openiotmark/iotmark-principles#transparency)
+[IoT Mark Transparency ⇢](https://github.com/betteriot/betteriot-principles#transparency)
 ## Security
-[IoT Mark Security ⇢](https://github.com/openiotmark/iotmark-principles#security)
+[IoT Mark Security ⇢](https://github.com/betteriot/betteriot-principles#security)
 
 https://www.particle.io/resources/securing-internet-of-things-products/
 > Security Checklist for the Internet of Things - Device Protocol Security (end-to-end); Hardware and Device Security; Cloud Security; Physical Security; Company Policies
@@ -268,7 +268,7 @@ https://www.fda.gov/downloads/MedicalDevices/DeviceRegulationandGuidance/Guidanc
 https://www.mitre.org/sites/default/files/publications/pr-18-1550-Medical-Device-Cybersecurity-Playbook.pdf
 > Medical Device Cybersecurity Regional Incident Preparedness and Response Playbook (v1.0, Oct 2018)
 ## Lifecycle
-[IoT Mark Lifecycle ⇢](https://github.com/openiotmark/iotmark-principles#lifecycle)
+[IoT Mark Lifecycle ⇢](https://github.com/betteriot/betteriot-principles#lifecycle)
 
 https://motherboard.vice.com/en_us/article/8xdp94/right-to-repair-california-bill
 > A California lawmaker is making the state the 18th in the country to consider legislation that would make it easier to fix your things.
