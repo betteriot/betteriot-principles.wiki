@@ -140,6 +140,12 @@ https://www.eff.org/privacybadger
 
 https://www.acm.org/articles/bulletins/2018/march/usacm-statement-on-data-privacy, https://www.acm.org/binaries/content/assets/public-policy/2018_usacm_statement_preservingpersonalprivacy.pdf
 > 10 principles and practices for building data privacy into modern technological systems. […] Fairness; Transparency; Collection Limitation and Minimisation; Individual Control; Data Integrity and Quality; Data Security; Data Retention and Disposal; Privacy Enhancement; Management and Accountability; Risk	Management
+
+https://www.iotprivacyforum.org/wp-content/uploads/2018/06/Clearly-Opaque-Privacy-Risks-of-the-Internet-of-Things.pdf
+> We find value in Alan Westin’s classic definition of privacy as “the claim of individuals, groups, or institutions to determine for themselves when, how, and to what extent information about them is communicated to others.”
+
+> And, though it may be worn possibly to the point of being threadbare, Warren and Brandeis’ conception of privacy as a ‘right to be let alone’ is still useful to bear in mind, especially as they envisioned this right to encompass thoughts, emotions and sentiments, which is particularly germane to the IoT. We also find useful Westin’s view that privacy protects four ‘states’: solitude, intimacy, anonymity, and reserve. That said, these views are predicated in part on harms resulting from invasion. We argue at different points in this report that the IoT threatens to decompose the notion of privacy invasion because of increasingly omnipresent sensors and because many IoT devices will be invited into our lives.
+
 ## Interoperability
 [IoT Mark Interoperability ⇢](https://github.com/betteriot/betteriot-principles#interoperability)
 
