@@ -141,6 +141,7 @@ https://www.eff.org/privacybadger
 https://www.acm.org/articles/bulletins/2018/march/usacm-statement-on-data-privacy, https://www.acm.org/binaries/content/assets/public-policy/2018_usacm_statement_preservingpersonalprivacy.pdf
 > 10 principles and practices for building data privacy into modern technological systems. […] Fairness; Transparency; Collection Limitation and Minimisation; Individual Control; Data Integrity and Quality; Data Security; Data Retention and Disposal; Privacy Enhancement; Management and Accountability; Risk	Management
 
+https://cltc.berkeley.edu/wp-content/uploads/2018/06/CLTC_Privacy_of_the_IoT-1.pdf (short version) and
 https://www.iotprivacyforum.org/wp-content/uploads/2018/06/Clearly-Opaque-Privacy-Risks-of-the-Internet-of-Things.pdf
 > We find value in Alan Westin’s classic definition of privacy as “the claim of individuals, groups, or institutions to determine for themselves when, how, and to what extent information about them is communicated to others.”
 
