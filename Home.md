@@ -299,6 +299,7 @@ https://www.wicker.senate.gov/public/_cache/files/3fd14600-d293-4064-861e-e3cbac
 > "Internet of Things Consumer Tips to Improve Personal Security Act of 2017", or "IOT Consumer TIPS Act of 2017"
 
 https://www.gov.uk/government/publications/code-of-practice-for-consumer-iot-security/code-of-practice-for-consumer-iot-security
+https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/773867/Code_of_Practice_for_Consumer_IoT_Security_October_2018.pdf
 > No default passwords; Implement a vulnerability disclosure policy; Keep software updated; Securely store credentials and security-sensitive data; Communicate securely; Minimise exposed attack surfaces; Ensure software integrity; Ensure that personal data is protected; Make systems resilient to outages; Monitor system telemetry data; Make it easy for consumers to delete personal data; Make installation and maintenance of devices easy; Validate input data
 
 ## Lifecycle
