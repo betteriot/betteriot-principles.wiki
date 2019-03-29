@@ -62,6 +62,9 @@ https://docs.google.com/document/d/1SN6hYeKe3eRK6x9D0Sr7GpCA4nirpyo3u68xG1A6NDs
 https://www.bsigroup.com/globalassets/localfiles/en-gb/internet-of-things/iot-factsheet.pdf
 > The BSI Kitemark for The Internet of Things - Generate trust in your brand
 
+https://www.gov.uk/government/publications/rapid-evidence-assessment-on-labelling-schemes-for-iot-security
+> Rapid evidence assessment on labelling schemes and implications for consumer IoT security (referencing IoTMark)
+
 https://trustabletech.org/
 > A trustmark for the Internet of Things
 
