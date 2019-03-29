@@ -291,6 +291,9 @@ https://www.mitre.org/sites/default/files/publications/pr-18-1550-Medical-Device
 https://www.gov.uk/government/collections/secure-by-design
 > Secure by Design - The Government's Code of Practice for Consumer Internet of Things (IoT) Security for manufacturers, with guidance for consumers on smart devices at home
 
+https://www.wicker.senate.gov/public/_cache/files/3fd14600-d293-4064-861e-e3cbac029981/finaliotconsumertipsact.pdf
+> "Internet of Things Consumer Tips to Improve Personal Security Act of 2017", or "IOT Consumer TIPS Act of 2017"
+
 ## Lifecycle
 [IoT Mark Lifecycle ⇢](https://github.com/betteriot/betteriot-principles#lifecycle)
 
