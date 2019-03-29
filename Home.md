@@ -17,6 +17,9 @@ Know Cards & Poster
 - https://github.com/betteriot/betteriot-knowcards/raw/master/iotmark_poster_principles.pdf (Download)
 
 ## Workshops, talks & articles
+[DZone](https://dzone.com/) interview with Alexandra Deschamps-Sonsino
+- https://dzone.com/articles/what-makes-a-good-connected-product
+
 [ThingsCon Salon](https://www.eventbrite.com/e/thingscon-salon-cologne-trust-cities-data-tickets-43136567635) Cologne talk
 - http://www.tamberg.org/thingscon/2018/IoTMarkThingsConCgn.pdf (w/ [.txt](http://www.tamberg.org/thingscon/2018/IoTMarkThingsConCgn.txt))
 
@@ -36,9 +39,6 @@ Know Cards & Poster
 [ThingsConAMS 2017](https://www.thingscon.nl/sessions/building-trust-iot-marks/) Amsterdam workshop
 - https://betteriot.wordpress.com/2017/12/06/thingsconams-workshop/
 - https://docs.google.com/spreadsheets/d/1f5jcA8HDq_ZRUJpzTE-NdOCchjxGSGtexts2xnJRLGo/edit?usp=sharing
-
-[DZone](https://dzone.com/) interview with Alexandra Deschamps-Sonsino
-- https://dzone.com/articles/what-makes-a-good-connected-product
 
 ## Similar initiatives
 http://www.consumersinternational.org/media/154809/iot-principles_v2.pdf
