@@ -78,6 +78,9 @@ https://www.slideshare.net/peterbihr/towards-a-trustmark-for-iot-30-may-2018 (CC
 http://www.tamberg.org/iotmark/2018/ConnectedProductReferenceModel.pdf
 > A simple reference model for connected products - Connected product; Device; Gateway; Backend; Client
 
+http://www.tamberg.org/fhnw/2019/IoT01Introduction.pdf (p.24)
+> IoT reference model - including physical/virtual interaction
+
 http://mappingtheiot.polimi.it/
 > Mapping the IoT Toolkit
 ## Privacy
