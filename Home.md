@@ -302,6 +302,9 @@ https://www.gov.uk/government/publications/code-of-practice-for-consumer-iot-sec
 https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/773867/Code_of_Practice_for_Consumer_IoT_Security_October_2018.pdf
 > No default passwords; Implement a vulnerability disclosure policy; Keep software updated; Securely store credentials and security-sensitive data; Communicate securely; Minimise exposed attack surfaces; Ensure software integrity; Ensure that personal data is protected; Make systems resilient to outages; Monitor system telemetry data; Make it easy for consumers to delete personal data; Make installation and maintenance of devices easy; Validate input data
 
+https://www.gov.uk/government/publications/mapping-of-iot-security-recommendations-guidance-and-standards
+> Mapping of IoT security recommendations, guidance and standards
+
 ## Lifecycle
 [IoT Mark Lifecycle ⇢](https://github.com/betteriot/betteriot-principles#lifecycle)
 
