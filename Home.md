@@ -58,6 +58,9 @@ https://docs.google.com/document/d/1SN6hYeKe3eRK6x9D0Sr7GpCA4nirpyo3u68xG1A6NDs
 https://www.bsigroup.com/globalassets/localfiles/en-gb/internet-of-things/iot-factsheet.pdf
 > The BSI Kitemark for The Internet of Things - Generate trust in your brand
 
+https://trustabletech.org/
+> A trustmark for the Internet of Things
+
 ## Governance
 https://people.dsv.su.se/~jpalme/ietf/golden-rule/
 > IETF Golden Rules - Be liberal in what you accept, and conservative in what you send; Do not munge forwarded data; Modify as late as possible; Leave nothing undefined; Cause no harm; Keep it simple, stupid; No voting, rough consensus; Plain ASCII text is enough
