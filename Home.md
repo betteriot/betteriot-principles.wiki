@@ -17,7 +17,7 @@ Know Cards & Poster
 - https://github.com/betteriot/betteriot-knowcards/raw/master/iotmark_poster_principles.pdf (Download)
 
 ## Workshops, talks & articles
-[DZone](https://dzone.com/) interview with Alexandra Deschamps-Sonsino
+[DZone](https://dzone.com/) interview with Alexandra Deschamps-Sonsino, 03.2019
 - https://dzone.com/articles/what-makes-a-good-connected-product
 
 [ThingsCon Salon](https://www.eventbrite.com/e/thingscon-salon-cologne-trust-cities-data-tickets-43136567635) Cologne talk
