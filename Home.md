@@ -305,6 +305,9 @@ https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attac
 https://www.gov.uk/government/publications/mapping-of-iot-security-recommendations-guidance-and-standards
 > Mapping of IoT security recommendations, guidance and standards
 
+https://www.etsi.org/deliver/etsi_ts/103600_103699/103645/01.01.01_60/ts_103645v010101p.pdf
+> Cyber Security for Consumer Internet of Things - No universal default passwords; Implement a means to manage reports of vulnerabilities; Keep software updated; Securely store credentials and security-sensitive data; Communicate securely; Minimize exposed attack surfaces; Ensure software integrity; Ensure that personal data is protected; Make systems resilient to outages; Examine system telemetry data; Make it easy for consumers to delete personal data; Make installation and maintenance of devices easy; Validate input data
+
 ## Lifecycle
 [IoT Mark Lifecycle ⇢](https://github.com/betteriot/betteriot-principles#lifecycle)
 
