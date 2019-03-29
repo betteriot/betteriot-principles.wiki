@@ -287,6 +287,10 @@ https://www.fda.gov/downloads/MedicalDevices/DeviceRegulationandGuidance/Guidanc
 
 https://www.mitre.org/sites/default/files/publications/pr-18-1550-Medical-Device-Cybersecurity-Playbook.pdf
 > Medical Device Cybersecurity Regional Incident Preparedness and Response Playbook (v1.0, Oct 2018)
+
+https://www.gov.uk/government/collections/secure-by-design
+> Secure by Design - The Government's Code of Practice for Consumer Internet of Things (IoT) Security for manufacturers, with guidance for consumers on smart devices at home
+
 ## Lifecycle
 [IoT Mark Lifecycle ⇢](https://github.com/betteriot/betteriot-principles#lifecycle)
 
